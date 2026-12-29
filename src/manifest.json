@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "QMS Wallet",
   "short_name": "QMS Wallet",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Multi-chain EVM wallet with a QMS-first, post-quantum-ready roadmap.",
   "minimum_chrome_version": "111",
   "action": {
