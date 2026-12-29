@@ -104,9 +104,7 @@ async function main() {
     await waitVisible(popup, 'welcome-screen');
     await shot(popup, '01-welcome.png');
 
-    // Switch UI to English for deterministic text in this run.
-    await popup.click(sel('language-toggle'));
-    await sleep(400);
+    // Fresh profiles default to English, which keeps the text deterministic in this run.
     step('welcome-screen');
 
     // ---- Create wallet + mandatory backup ----

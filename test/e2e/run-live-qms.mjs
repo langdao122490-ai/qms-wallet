@@ -56,8 +56,6 @@ async function main() {
     popup.on('pageerror', (e) => consoleErrors.push(String(e)));
     await popup.goto(`chrome-extension://${extensionId}/popup.html`, { waitUntil: 'domcontentloaded' });
     await waitVisible(popup, 'welcome-screen');
-    await popup.click(sel('language-toggle'));
-    await sleep(400);
 
     // Create wallet
     await popup.click(sel('create-wallet-btn'));

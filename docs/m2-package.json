@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-29T08:19:25.432Z",
-  "file": "artifacts/qms-wallet-0.1.0.zip",
-  "bytes": 344280,
-  "sha256": "92bc8b90e6aed983c9c643bc9d5e4959ae43b265f0715d367753ddcf67df28f4",
+  "generatedAt": "2026-12-29T09:05:35.254Z",
+  "file": "artifacts/qms-wallet-0.1.1.zip",
+  "bytes": 344307,
+  "sha256": "11b1a51b16941d043c68071d2126e69f41fa72f0bdeb2d41cb57e069a16a90b2",
   "name": "QMS Wallet",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "manifestVersion": 3,
   "minimumChromeVersion": "111",
   "files": [

@@ -56,7 +56,7 @@ All addresses below returned non-empty bytecode from `eth_getCode` on 2026-12-29
 ### Verification run in the repository
 
 - `npm run typecheck` — pass.
-- `npm test` — **13 files, 83 tests passed**, including vault encryption, key derivation/signing, EIP-1559 serialization, replacement fee bump, custom RPC validation, WebAuthn helpers, PQ interface placeholders, fee/gas/finality SDK, phishing, history merge, formatting and protocol/i18n.
+- `npm test` — **14 files, 84 tests passed**, including default settings, vault encryption, key derivation/signing, EIP-1559 serialization, replacement fee bump, custom RPC validation, WebAuthn helpers, PQ interface placeholders, fee/gas/finality SDK, phishing, history merge, formatting and protocol/i18n.
 - `npm run build` — production extension built; static audit **11/11 checks passed** (minimal permissions, HTTPS-only hosts, self-only CSP, no remote code/eval, no test secrets in output, no high-risk permissions).
 - `npm run audit:prod` — **0 vulnerabilities** in production dependencies.
 - Real-key leak scan — the three test-wallet secrets in the ignored `.secrets/` directory do not appear in any scanned repository file.

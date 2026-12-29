@@ -14,13 +14,13 @@ A multi-chain EVM browser wallet (Chrome MV3) built with a QMS-first, post-quant
 
 **QMS Builder Program (Cohort 2):** [project profile and shipping evidence](docs/builder-program.md) · [90-day plan](docs/90-day-plan.md) · [program page](https://qms.finance/builders-program) · [privacy policy](docs/privacy-policy.md)
 
-> **Status: M1 (EOA MVP, QMS + Sepolia live acceptance), M2 engineering (replacement/cancel, custom RPC, privacy mode, packaging), M3 (ERC-4337 v0.8 smart accounts with real browser WebAuthn Passkey, Paymaster-sponsored transfers, EIP-7702 upgrade, self-hosted light bundler), and M4 interface-only (algorithm-agnostic PQ verifier interface, stub, registry, fee hook, migration guide) complete, version 0.1.0.** Testnet prototype — not audited; bundler is a local light service, not production infrastructure. **No PQ algorithm is implemented or enabled**; QMS has not published its account-level scheme. Do not use with real assets.
+> **Status: M1 (EOA MVP, QMS + Sepolia live acceptance), M2 engineering (replacement/cancel, custom RPC, privacy mode, packaging), M3 (ERC-4337 v0.8 smart accounts with real browser WebAuthn Passkey, Paymaster-sponsored transfers, EIP-7702 upgrade, self-hosted light bundler), and M4 interface-only (algorithm-agnostic PQ verifier interface, stub, registry, fee hook, migration guide) complete, version 0.1.1.** Testnet prototype — not audited; bundler is a local light service, not production infrastructure. **No PQ algorithm is implemented or enabled**; QMS has not published its account-level scheme. Do not use with real assets.
 >
 > - QMS Testnet live acceptance passed: a real transfer sent from the extension reached `finalized` (`0xeb17e575…cf556`, block 242111 / finalized 242112).
 > - Ethereum Sepolia live acceptance passed: imported test wallet `0xAD7c…B9b5` sent 0.01 Sepolia ETH (`0x77311cec…e8e14a`, block 12430644 / finalized 12430653, 21000 gas) and the UI showed `Finalized` for that hash.
 > - M2 mock extension E2E adds: custom RPC save/verify/clear, privacy-mode mask/reveal, and cancel-pending replacement at the same nonce (+10% fees), alongside the full M1 flow.
-> - Store package: `artifacts/qms-wallet-0.1.0.zip` (SHA-256 in [docs/m2-package.json](docs/m2-package.json)).
-> - GitHub prerelease: [v0.1.0](https://github.com/langdao122490-ai/qms-wallet/releases/tag/v0.1.0) with the installable testnet zip attached (pre-release, not audited).
+> - Store package: `artifacts/qms-wallet-0.1.1.zip` (SHA-256 in [docs/m2-package.json](docs/m2-package.json)).
+> - GitHub prerelease: [v0.1.1](https://github.com/langdao122490-ai/qms-wallet/releases/tag/v0.1.1) with the installable testnet zip attached (pre-release, not audited).
 > - M3 QMS Testnet pass (wallet UI + Chromium virtual WebAuthn authenticator): Passkey smart account `0xbdbf…395d` created via real `navigator.credentials.create`; a 0.01 QMS transfer signed by `navigator.credentials.get` was paid by `QmsPaymaster` (UserOp tx `0x881a…f73d`, finalized). EOA `0x9063…F64c` was upgraded via EIP-7702 and a 0.02 QMS transfer from the original address was sponsored (UserOp tx `0x5b49…d926`, finalized). Details: [docs/m3-report.md](docs/m3-report.md), [docs/m3-live-extension-results.json](docs/m3-live-extension-results.json), [docs/m3-aa-flow-results.json](docs/m3-aa-flow-results.json).
 > - M3 contracts on QMS Testnet: EntryPoint `0xc775bb5927f29d06e61384dfb26f7d88e06703a4`, Factory `0x4f242bdec1c98ab12aa2a3580914baa1cb7a243d`, ECDSAVerifier `0x03e090d575f8e4d38395581373c82d912c9aedbd`, PasskeyVerifier `0x4640f3945f430adf6c09e37fb176ecb0cd1e42f6`, Paymaster `0xf65f20c67c64b63a06c72f942d3cde393bb0d2ca`.
 > - M4 (interface only): `IPQVerifier`/`PQVerifierStub`/`PQVerifierRegistry` + `estimatePQVerificationOverhead` hook + placeholder tests + [docs/pq-migration.md](docs/pq-migration.md). No PQ algorithm, precompile, scheme id or gas value is assumed; official QMS account-level spec is still pending ([docs/m4-report.md](docs/m4-report.md)).
@@ -46,7 +46,7 @@ A multi-chain EVM browser wallet (Chrome MV3) built with a QMS-first, post-quant
 - Store packaging (`npm run package`) produces a Chrome Web Store zip plus SHA-256.
 - EIP-1193 provider + EIP-6963 discovery, read-only method whitelist, approval windows for connect, `personal_sign`, `eth_signTypedData_v4`, `eth_sendTransaction`, `wallet_switchEthereumChain`; reject returns 4001.
 - Phishing checks: punycode display, mixed-script/confusable characters, protected-brand lookalikes and deceptive subdomains; block-level warnings require explicit acknowledgement.
-- Chinese / English UI, auto-lock, password attempt backoff, security settings, password-gated one-word-at-a-time backup reveal.
+- English-first UI (new profiles default to English) with a simplified Chinese language toggle, auto-lock, password attempt backoff, security settings, password-gated one-word-at-a-time backup reveal.
 
 ## Quick start
 
@@ -78,6 +78,7 @@ The popup is organized around four primary destinations: **Home**, **Activity**,
 - **Smart** leads with account state and primary actions; bundler configuration is secondary and collapsed by default.
 - **Settings** groups general preferences, network/data providers, and security/recovery instead of presenting one undifferentiated form.
 - The dApp approval window shares the same visual system and keeps origin, action, amount, fees, warnings, and approval controls clearly separated.
+- **Language:** fresh profiles start in English; the header button and Settings offer English / 简体中文. A saved choice is kept across restarts, and switching updates date formatting and the document language.
 
 Chinese and English layouts at 380×600 and 360×600 are checked in [docs/screenshots/redesign](docs/screenshots/redesign). The toolbar-opened popup is also verified as a real 380×600 extension window in [25-real-toolbar-popup-zh.png](docs/screenshots/redesign/25-real-toolbar-popup-zh.png). The older end-to-end screenshots in [docs/screenshots](docs/screenshots) are regenerated by `npm run e2e`.
 
@@ -86,7 +87,7 @@ Chinese and English layouts at 380×600 and 360×600 are checked in [docs/screen
 | Command | What it does |
 |---|---|
 | `npm run typecheck` | TypeScript strict, no emit |
-| `npm test` | Vitest unit tests (83 tests): vault, multi-wallet collection/migration, derivation/signing, EIP-1559 serialization, replacement fee bump, custom RPC URL validation, WebAuthn DER/base64url helpers, M4 PQ fee-hook/interface placeholder checks, fee/gas/finality SDK, phishing, history merge, formatting, protocol/i18n |
+| `npm test` | Vitest unit tests (84 tests): default settings, vault, multi-wallet collection/migration, derivation/signing, EIP-1559 serialization, replacement fee bump, custom RPC URL validation, WebAuthn DER/base64url helpers, M4 PQ fee-hook/interface placeholder checks, fee/gas/finality SDK, phishing, history merge, formatting, protocol/i18n |
 | `npm run e2e` | Loads the real built extension in Chromium against a local mock EVM: create → backup → receive → send → finalized, plus EIP-6963 connect, `personal_sign`, dApp send, reject 4001, whitelist check, custom RPC, privacy mode, replacement, and two-wallet B → A transfer with relock/unlock |
 | `npm run e2e:live` | Builds production `dist`, loads it, and performs a real QMS Testnet transfer from a fresh wallet funded by the M0 probe wallet; waits for finalized. Testnet only; consumes a small amount of test QMS |
 | `npm run e2e:live:sepolia` | Builds production `dist`, imports the funded Sepolia test mnemonic from `.secrets/sepolia-test-wallet.json`, sends 0.01 Sepolia ETH, and waits for `finalized` (about 13 minutes). Sepolia testnet only |
@@ -97,14 +98,14 @@ Chinese and English layouts at 380×600 and 360×600 are checked in [docs/screen
 
 Latest recorded results:
 
-- Unit: **13 files / 83 tests passed** (`test/unit/`).
+- Unit: **14 files / 84 tests passed** (`test/unit/`).
 - Mock extension E2E: **PASS** — [docs/m1-e2e-results.json](docs/m1-e2e-results.json), screenshots 01–10, 21–23, and 29–32. Covers M1 flows plus M2 custom RPC, privacy mode, cancel-pending replacement, and multi-wallet import, relock/unlock, and B → A transfer.
 - QMS Testnet live E2E: **PASS** — [docs/m1-live-qms-results.json](docs/m1-live-qms-results.json), screenshots 11–15.
 - Ethereum Sepolia live E2E: **PASS** — [docs/m1-live-sepolia-results.json](docs/m1-live-sepolia-results.json), screenshots 16–20.
 - M3 live extension E2E (QMS Testnet, Chromium virtual WebAuthn): **PASS** — [docs/m3-live-extension-results.json](docs/m3-live-extension-results.json), screenshots 24–28.
 - M3 protocol-level Node flow: **PASS** — [docs/m3-aa-flow-results.json](docs/m3-aa-flow-results.json).
 - Static audit: **PASS** — [docs/m1-audit-results.json](docs/m1-audit-results.json) (11 checks).
-- Store package (rebuilt with multi-wallet support): `artifacts/qms-wallet-0.1.0.zip`, 14 files, 344,280 bytes, SHA-256 `92bc8b90e6aed983c9c643bc9d5e4959ae43b265f0715d367753ddcf67df28f4` — [docs/m2-package.json](docs/m2-package.json).
+- Store package (v0.1.1, English by default): `artifacts/qms-wallet-0.1.1.zip`, 14 files, 344,307 bytes, SHA-256 `11b1a51b16941d043c68071d2126e69f41fa72f0bdeb2d41cb57e069a16a90b2` — [docs/m2-package.json](docs/m2-package.json).
 - `npm audit` (all dependencies, official registry): 0 vulnerabilities; `overrides.tmp=0.2.7` resolves a build-tool-only advisory in `solc`'s dependency chain.
 - Live E2E requires testnet funds: QMS via the M0 probe wallet; Sepolia via the imported `.secrets/sepolia-test-wallet.json` (0.04 Sepolia ETH remains in that test wallet after the 0.01 ETH acceptance transfer).
 

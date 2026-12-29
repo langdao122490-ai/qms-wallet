@@ -60,8 +60,6 @@ async function main() {
     popup.on('pageerror', (e) => consoleErrors.push(String(e)));
     await popup.goto(`chrome-extension://${extensionId}/popup.html`, { waitUntil: 'domcontentloaded' });
     await waitVisible(popup, 'welcome-screen');
-    await popup.click(sel('language-toggle'));
-    await sleep(400);
     await shot(popup, '16-sepolia-welcome.png');
 
     // Import the funded test wallet (mnemonic is never logged; input is cleared by the UI after success).

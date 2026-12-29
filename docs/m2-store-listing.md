@@ -1,6 +1,6 @@
 # QMS Wallet — Chrome Web Store 提交材料（M2）
 
-> 状态：草稿，待发布者填写真实联系邮箱/网站并在开发者后台最终确认。所有描述必须与当前 0.1.0 构建一致。
+> 状态：草稿，待发布者填写真实联系邮箱/网站并在开发者后台最终确认。所有描述必须与当前 0.1.1 构建一致。
 
 ## 1. 基本信息
 
@@ -8,8 +8,8 @@
 - 简短描述（≤132 字符，英文）：`Multi-chain EVM wallet for QMS Testnet and Sepolia: self-custody, EIP-1559, dApp provider, passkey-ready roadmap.`（120 字符）
 - 简短描述（中文）：`面向 QMS Testnet 与 Sepolia 的多链 EVM 自托管钱包，支持 EIP-1559、dApp 连接与后量子路线。`
 - 类别：Productivity / Developer Tools（以开发者后台可选类别为准）
-- 语言：English、简体中文
-- 版本：0.1.0
+- 语言：English（默认）、简体中文
+- 版本：0.1.1
 - 最低 Chrome：111
 - 官网/支持：待发布者填写（不得填写虚假地址）
 - 隐私政策 URL：发布后指向托管版本的 `docs/privacy-policy.md`（待托管）
@@ -28,9 +28,9 @@ Current release (0.1.x, testnet):
 - EIP-1193 provider and EIP-6963 discovery for dApps. Every connect, signature and transaction request opens an approval window with origin, network, method, summary, raw parameters, fees and warnings. Lookalike/punycode domains trigger explicit security warnings.
 - Privacy mode masks balances and activity amounts until you reveal them for 15 seconds.
 - Optional custom RPC per network (including dRPC keys in the URL) and an optional Etherscan V2 API key for Sepolia history. Endpoints are verified (chain ID) before use.
-- Chinese and English UI.
+- English-first UI with a simplified Chinese language option (English is the default for new profiles).
 
-Testnet software; not audited. Do not use with real assets. Smart-account/passkey features and post-quantum verification are on the roadmap and are not part of this version.
+Testnet software; not audited. Do not use with real assets. ERC-4337 Passkey smart accounts, Paymaster sponsorship and EIP-7702 are available on QMS Testnet only. No post-quantum verification algorithm is implemented or enabled; the PQ verifier interface waits for QMS's official account-level scheme.
 
 ## 3. 单一用途声明
 

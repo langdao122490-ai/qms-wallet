@@ -34,18 +34,19 @@ function sourceLabel(kind: DappRequestView['kind']): TranslationKey {
 function ApprovalApp() {
   const id = useMemo(() => new URLSearchParams(location.search).get('id') ?? '', []);
   const [view, setView] = useState<DappRequestView | null>(null);
-  const [locale, setLocale] = useState<Locale>('zh-CN');
+  const [locale, setLocale] = useState<Locale>('en-US');
   const [error, setError] = useState<string | null>(null);
   const [expired, setExpired] = useState(false);
   const [ack, setAck] = useState(false);
   const [busy, setBusy] = useState(false);
   const t = useCallback((key: TranslationKey, params?: Record<string, string | number>) => translate(locale, key, params), [locale]);
+  useEffect(() => { document.documentElement.lang = locale; }, [locale]);
 
   const loadWalletLocale = useCallback(async () => {
     try {
       const state = await sendUi({ type: 'wallet.state' }) as WalletState;
       setLocale(state.settings.locale);
-    } catch { /* default zh-CN */ }
+    } catch { /* default en-US */ }
   }, []);
 
   const load = useCallback(async () => {

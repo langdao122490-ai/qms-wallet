@@ -7,7 +7,7 @@ Targets in this document are commitments for the program, not current traction.
 
 ## Starting point
 
-- Working Chrome MV3 wallet: BIP39/BIP32/BIP44 vault, multi-account and multi-wallet, EIP-1559 send/receive, history, replacement/cancel, privacy mode, custom RPC, phishing checks, Chinese/English UI.
+- Working Chrome MV3 wallet: BIP39/BIP32/BIP44 vault, multi-account and multi-wallet, EIP-1559 send/receive, history, replacement/cancel, privacy mode, custom RPC, phishing checks, English-first UI with a simplified Chinese toggle.
 - M3 smart accounts on QMS Testnet: real browser WebAuthn Passkey creation and signing, Paymaster-sponsored transfers, EIP-7702 upgrade, self-hosted light bundler.
 - QMS-specific policy is measured and unit-tested; live QMS and Sepolia acceptance transactions and M3 contracts are on-chain (see [builder-program.md](builder-program.md)).
 - M4 interface-only PQ verifier, stub, registry and fee hook are ready for an official QMS scheme.
@@ -21,7 +21,7 @@ Targets in this document are commitments for the program, not current traction.
    - Deploy the bundler as a persistent HTTPS service with a queue, per-IP/per-account rate limits, `maxCostPerOp` caps, structured logs, health checks and alerts; keep the signing key in a managed secret store.
    - Provide a reproducible container deployment and a documented fallback to a user-supplied bundler URL. Do not ship production keys in the extension.
 2. **Quality and security**
-   - Keep the GitHub Actions CI green on every pull request (typecheck, 83+ unit tests, build, 11-point static audit, dependency audit).
+   - Keep the GitHub Actions CI green on every pull request (typecheck, 84+ unit tests, build, 11-point static audit, dependency audit).
    - Add a Chromium extension E2E job covering custom-RPC permission prompts, EIP-712 and Passkey flows; manually verify the real browser permission prompt path before any store submission.
    - Freeze the audit scope for the smart-account contracts, paymaster policy, bundler and background key handling; request quotes and book an independent review.
    - Publish a short threat model and a signed 0.1.x testnet release with checksums.

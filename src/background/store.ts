@@ -30,7 +30,7 @@ export interface SitePermissions {
 }
 
 export function defaultSettings(): StoredSettings {
-  return { locale: 'zh-CN', autoLockMinutes: 15, selectedChainId: CHAINS[0]?.chainId ?? 19480, privacyMode: false, rpcOverrides: {}, bundlerUrl: M3_DEFAULT_BUNDLER || '' };
+  return { locale: 'en-US', autoLockMinutes: 15, selectedChainId: CHAINS[0]?.chainId ?? 19480, privacyMode: false, rpcOverrides: {}, bundlerUrl: M3_DEFAULT_BUNDLER || '' };
 }
 
 async function getLocal<T>(key: string, fallback: T): Promise<T> {

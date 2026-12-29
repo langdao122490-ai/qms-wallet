@@ -34,7 +34,7 @@ import { SmartTab } from './smart-tab';
 type T = (key: TranslationKey, params?: Record<string, string | number>) => string;
 
 function useLocale(state: WalletState | null): { locale: Locale; t: T; err: (e: unknown) => string } {
-  const locale = state?.settings.locale ?? 'zh-CN';
+  const locale = state?.settings.locale ?? 'en-US';
   const t: T = useCallback((key, params) => translate(locale, key, params), [locale]);
   const err = useCallback((e: unknown) => (e instanceof UiError ? translateError(locale, e) : e instanceof Error ? translateError(locale, { code: 'DEFAULT', message: e.message }) : translateError(locale, { code: 'DEFAULT', message: '' })), [locale]);
   return { locale, t, err };
@@ -1256,8 +1256,8 @@ function SettingsTab({ state, setState, locale, t, err }: { state: WalletState; 
             <span className="setting-icon"><AppIcon name="globe" size={18} /></span>
             <label className="setting-control"><span>{t('settings.language')}</span>
               <select data-testid="settings-language" value={locale} onChange={(e) => void saveSettings({ locale: e.target.value as Locale })}>
-                <option value="zh-CN">简体中文</option>
                 <option value="en-US">English</option>
+                <option value="zh-CN">简体中文</option>
               </select>
             </label>
           </div>
@@ -1644,6 +1644,8 @@ function App() {
   const [state, setState] = useState<WalletState | null>(null);
   const [fatal, setFatal] = useState<string | null>(null);
   const { locale, t, err } = useLocale(state);
+
+  useEffect(() => { document.documentElement.lang = locale; }, [locale]);
 
   const loadState = useCallback(async () => {
     try {
