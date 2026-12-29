@@ -1,0 +1,63 @@
+{
+  "name": "qms-wallet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "QMS Wallet — a multi-chain EVM browser wallet focused on QMS post-quantum readiness.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/langdao122490-ai/qms-wallet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/langdao122490-ai/qms-wallet/issues"
+  },
+  "homepage": "https://github.com/langdao122490-ai/qms-wallet#readme",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "icons": "node scripts/make-icons.mjs",
+    "build": "node scripts/make-icons.mjs && node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "e2e": "node test/e2e/run-e2e.mjs",
+    "e2e:live": "node test/e2e/run-live-qms.mjs",
+    "e2e:live:sepolia": "node test/e2e/run-live-sepolia.mjs",
+    "audit": "node scripts/audit.mjs",
+    "audit:prod": "npm audit --registry=https://registry.npmjs.org --omit=dev",
+    "package": "npm run build && npm run audit && node scripts/package.mjs",
+    "m4:compile": "node scripts/m4-compile.mjs",
+    "m3:compile": "node scripts/m3-compile.mjs",
+    "m3:deploy": "node scripts/m3-deploy.mjs",
+    "m3:flow": "node scripts/m3-aa-flow.mjs",
+    "m3:bundler": "node packages/bundler/server.mjs",
+    "probe:m0": "node scripts/m0-probe.mjs",
+    "probe:m0:funded": "node scripts/m0-funded.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.5.1",
+    "@scure/bip32": "^2.5.0",
+    "@scure/bip39": "^2.5.0",
+    "punycode": "^2.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "viem": "2.58.15"
+  },
+  "overrides": {
+    "tmp": "0.2.7"
+  },
+  "devDependencies": {
+    "@account-abstraction/contracts": "^0.8.0",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.12",
+    "@types/punycode": "^2.1.4",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "playwright-core": "1.66.1",
+    "solc": "^0.8.39",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

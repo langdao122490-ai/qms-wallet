@@ -1,0 +1,10 @@
+{
+  "name": "@qms-wallet/sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pure TypeScript helpers for QMS/EVM fee, gas and finality math. Contains no key-handling logic.",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

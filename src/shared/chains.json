@@ -1,0 +1,58 @@
+[
+  {
+    "name": "QMS Testnet",
+    "chain": "QMS",
+    "rpc": ["https://rpc.testnet.qms.finance"],
+    "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+    "faucets": ["https://faucet.testnet.qms.finance"],
+    "nativeCurrency": { "name": "QMS", "symbol": "QMS", "decimals": 18 },
+    "infoURL": "https://qms.finance",
+    "shortName": "qmstest",
+    "chainId": 19480,
+    "networkId": 19480,
+    "slip44": 1,
+    "explorers": [
+      { "name": "QMSScan", "url": "https://testnet.qmsscan.io", "standard": "EIP3091" }
+    ],
+    "status": "active",
+    "qmsWallet": {
+      "profile": "qms-testnet",
+      "historyProvider": "blockscout-v2",
+      "historyApi": "https://testnet.qmsscan.io/api/v2",
+      "gasBufferBps": 2000,
+      "largeTransferThreshold": "1000000000000000000",
+      "finality": "explicit",
+      "supportsWithdrawals": true,
+      "testnet": true,
+      "txTypes": ["0", "1", "2", "4"]
+    }
+  },
+  {
+    "name": "Sepolia",
+    "chain": "ETH",
+    "rpc": ["https://ethereum-sepolia-rpc.publicnode.com"],
+    "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+    "faucets": [],
+    "nativeCurrency": { "name": "Sepolia Ether", "symbol": "ETH", "decimals": 18 },
+    "infoURL": "https://ethereum.org",
+    "shortName": "sep",
+    "chainId": 11155111,
+    "networkId": 11155111,
+    "slip44": 1,
+    "explorers": [
+      { "name": "Etherscan Sepolia", "url": "https://sepolia.etherscan.io", "standard": "EIP3091" }
+    ],
+    "status": "active",
+    "qmsWallet": {
+      "profile": "standard-evm",
+      "historyProvider": "etherscan-v2",
+      "historyApi": "https://api.etherscan.io/v2/api",
+      "gasBufferBps": 2000,
+      "largeTransferThreshold": "100000000000000000",
+      "finality": "finalized-tag",
+      "supportsWithdrawals": false,
+      "testnet": true,
+      "txTypes": ["0", "1", "2", "4"]
+    }
+  }
+]

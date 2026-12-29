@@ -1,0 +1,180 @@
+{
+  "out": "docs/m0-probe-results.json",
+  "chain": {
+    "id": 19480,
+    "client": "Geth/v10.0.0/drpc",
+    "matches": true
+  },
+  "blockSample": 48,
+  "blockIntervalStats": {
+    "n": 47,
+    "mean": 9.55,
+    "median": 7,
+    "min": 1,
+    "max": 29,
+    "stdev": 8.1
+  },
+  "baseFeeTransitions": {
+    "allMatch": true,
+    "mismatches": 0
+  },
+  "txTypeCounts": {
+    "0": 1539,
+    "2": 1478
+  },
+  "withdrawals": {
+    "blocksWith": 48,
+    "zeroTxWithWithdrawals": 0
+  },
+  "finality": {
+    "safeEqFinalized": true,
+    "lagStats": {
+      "min": 2,
+      "max": 2,
+      "mean": 2
+    },
+    "finalizedAdvancedBy": 3
+  },
+  "fees": {
+    "latestBaseFeeGwei": "0.000000008",
+    "predictedNextBaseFeeGwei": "0.000000008",
+    "gasPriceGwei": "0.107624114",
+    "priorityGwei": "0.107624098",
+    "qmsRuleCheck": {
+      "expectedGasPriceWei": "107624114",
+      "actualGasPriceWei": "107624114",
+      "gasPriceEqualsPriorityPlus2xLatestBase": true,
+      "note": "If true, eth_gasPrice already includes 2x the latest base fee plus priority; using it as maxFee leaves no headroom for base-fee growth."
+    },
+    "recommended": {
+      "maxPriorityFeePerGasWei": "107624098",
+      "maxFeePerGasWei": "107624114",
+      "maxFeePerGasGwei": "0.107624114",
+      "note": "maxFeePerGas = 2 * predicted next-block base fee + priority fee, per QMS docs."
+    }
+  },
+  "estimate": [
+    {
+      "name": "zero-address self transfer, value 0",
+      "gas": 21000,
+      "with20Pct": 25200,
+      "ok": true
+    },
+    {
+      "name": "zero-address transfer to dead address, value 1 wei",
+      "gas": 21000,
+      "with20Pct": 25200,
+      "ok": true
+    },
+    {
+      "name": "funded sender 0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b simple transfer, value 0",
+      "gas": 21000,
+      "with20Pct": 25200,
+      "ok": true
+    },
+    {
+      "name": "funded sender 0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b simple transfer, value 1 wei",
+      "gas": 21000,
+      "with20Pct": 25200,
+      "ok": true
+    },
+    {
+      "name": "funded sender 0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b self transfer, value 1 wei",
+      "gas": 21000,
+      "with20Pct": 25200,
+      "ok": true
+    }
+  ],
+  "precompiles": {
+    "ecrecover": true,
+    "sha256": true,
+    "ripemd160": true,
+    "identity": true,
+    "modexp": true,
+    "bn256Add": true,
+    "bn256ScalarMul": true,
+    "bn256Pairing": true,
+    "blake2f": true,
+    "kzgPointEvaluation": false,
+    "blsMapFpToG1": true,
+    "blsMapFp2ToG2": true,
+    "blsG1Add": true,
+    "blsG1Msm": true,
+    "blsG2Add": true,
+    "blsG2Msm": true,
+    "blsPairing": true,
+    "p256": "present-and-verifying"
+  },
+  "predeploys": {
+    "Multicall3": {
+      "latestBytes": 3808,
+      "genesisBytes": 3808,
+      "genesisError": null
+    },
+    "Create2Deployer": {
+      "latestBytes": 69,
+      "genesisBytes": 69,
+      "genesisError": null
+    },
+    "Permit2": {
+      "latestBytes": 9152,
+      "genesisBytes": 9152,
+      "genesisError": null
+    }
+  },
+  "namespaces": {
+    "rpc_modules": "-32601 method is not available",
+    "debug_traceBlockByNumber": "35 method is not available on free plan",
+    "debug_traceTransaction": "35 method is not available on free plan",
+    "trace_block": "35 method is not available on free plan",
+    "txpool_status": "35 method is not available on free plan",
+    "admin_nodeInfo": "-32601 method is not available",
+    "eth_getProof": "ok"
+  },
+  "rawType": {
+    "type2": {
+      "sent": true,
+      "accepted": false,
+      "result": null,
+      "error": {
+        "code": -32003,
+        "message": "insufficient funds for gas * price + value: have 0 want 200000000000000",
+        "data": null
+      }
+    },
+    "type3": {
+      "sent": true,
+      "rawLengthBytes": 151,
+      "locallyDecodesAs": "eip4844",
+      "accepted": false,
+      "result": null,
+      "error": {
+        "code": -32602,
+        "message": "failed to decode signed transaction",
+        "data": null
+      },
+      "note": "QMS docs say type-3 is rejected with -32003; this live RPC rejected a locally valid EIP-4844 transaction earlier, at decode time, with -32602. Either way it is not accepted; the wallet must never construct type 3."
+    },
+    "type4": {
+      "sent": true,
+      "rawLengthBytes": 208,
+      "accepted": false,
+      "result": null,
+      "error": {
+        "code": -32003,
+        "message": "insufficient funds for gas * price + value: have 0 want 200000000000000",
+        "data": null
+      },
+      "note": "Unfunded ephemeral sender: a supported type normally fails with insufficient funds; an unsupported type fails with -32003 before balance checks."
+    }
+  },
+  "explorer": {
+    "stats": 200,
+    "withdrawals": 200,
+    "tx": 200,
+    "addrTx": 200,
+    "addrWithdrawals": 200,
+    "verifyGet": 404
+  },
+  "errors": []
+}

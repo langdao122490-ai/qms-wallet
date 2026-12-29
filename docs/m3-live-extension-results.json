@@ -1,0 +1,139 @@
+{
+  "startedAt": "2026-12-28T16:37:38.822Z",
+  "network": "QMS Testnet",
+  "chainId": 19480,
+  "steps": [
+    {
+      "name": "bundler-started",
+      "at": "2026-12-28T16:37:38.898Z",
+      "data": {
+        "url": "http://127.0.0.1:57595/rpc",
+        "beneficiary": "0x369eA15c0BdfE42bd41FA4fb7D7Edcf0fe934007"
+      }
+    },
+    {
+      "name": "m3-build-ready",
+      "at": "2026-12-28T16:37:39.651Z",
+      "data": {
+        "hostPermissions": [
+          "http://127.0.0.1/*",
+          "https://api.etherscan.io/*",
+          "https://ethereum-sepolia-rpc.publicnode.com/*",
+          "https://rpc.testnet.qms.finance/*",
+          "https://testnet.qmsscan.io/*"
+        ],
+        "bundler": "http://127.0.0.1:57595/rpc"
+      }
+    },
+    {
+      "name": "wallet-imported",
+      "at": "2026-12-28T16:37:41.668Z",
+      "data": {
+        "address": "0x90631D7e375babF79E157377798d1C40BC7DF64c"
+      }
+    },
+    {
+      "name": "eoa-funded",
+      "at": "2026-12-28T16:37:53.327Z",
+      "data": {
+        "hash": "0xfb2639505f10f07e085592e1fd0ecb2128faf9fda74e715a98d05a5c173468cd",
+        "blockNumber": 242810
+      }
+    },
+    {
+      "name": "virtual-authenticator-added",
+      "at": "2026-12-28T16:37:53.439Z",
+      "data": {
+        "authenticatorId": "d2e269c6-fa45-4a39-8cc5-5238f67cd802"
+      }
+    },
+    {
+      "name": "smart-tab-opened",
+      "at": "2026-12-28T16:37:53.689Z",
+      "data": {
+        "bundlerHost": "127.0.0.1:57595"
+      }
+    },
+    {
+      "name": "passkey-smart-account-created",
+      "at": "2026-12-28T16:37:54.668Z",
+      "data": {
+        "address": "0xbdbf4A05f742b10499906164102c57759302395d",
+        "accountId": "passkey:0xbdbf4a05f742b10499906164102c57759302395d"
+      }
+    },
+    {
+      "name": "passkey-account-funded",
+      "at": "2026-12-28T16:38:07.423Z",
+      "data": {
+        "hash": "0xa39ff3c03e5e74c6065feeb43b380ed74e9943096d0a48e4c27c511d6040b229",
+        "blockNumber": 242812
+      }
+    },
+    {
+      "name": "passkey-userop-finalized",
+      "at": "2026-12-28T16:39:03.082Z",
+      "data": {
+        "userOpHash": "0xdb63a12a769341730dedbb32be703eab121e771aae3225e8acbefa2fbabb3cb7",
+        "txHash": "0x881aeec269a686dd0ac348591f3665196c075a1f5e26256c1af638e0fb8bf73d",
+        "recipientBalanceWei": "10000000000000000",
+        "accountBalanceWei": "0"
+      }
+    },
+    {
+      "name": "eoa-7702-upgraded",
+      "at": "2026-12-28T16:39:50.663Z",
+      "data": {
+        "address": "0x90631D7e375babF79E157377798d1C40BC7DF64c",
+        "code": "0xef01000ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+        "notice": "EOA upgraded and finalized · 0x90631D…7DF64c",
+        "noticeText": "EOA upgraded and finalized · 0x7a7b45e865…",
+        "selected": "0x90631D7e375babF79E157377798d1C40BC7DF64c · Balance: 0.049986 QMS"
+      }
+    },
+    {
+      "name": "eoa-7702-sponsored-transfer-finalized",
+      "at": "2026-12-28T16:40:18.680Z",
+      "data": {
+        "userOpHash": "0x0e001c3d83f5724018e72536d3ed3fb8ebd851703ac1534ca6d1ebf9fec9f6d7",
+        "txHash": "0x5b4956a20402bdb4b81e88204f929a7d2eaa0972bb72200c3d5424c012e8d926",
+        "recipientBalanceWei": "20000000000000000",
+        "ownerBalanceAfter": "0.029986619417897665"
+      }
+    }
+  ],
+  "screenshots": [
+    "docs/screenshots/24-m3-smart-tab.png",
+    "docs/screenshots/25-m3-passkey-account-created.png",
+    "docs/screenshots/26-m3-passkey-sponsored-finalized.png",
+    "docs/screenshots/27-m3-7702-upgraded.png",
+    "docs/screenshots/28-m3-7702-sponsored-finalized.png"
+  ],
+  "ok": true,
+  "eoaAddress": "0x90631D7e375babF79E157377798d1C40BC7DF64c",
+  "recipients": {
+    "passkey": "0xE22e3898Db1d01228B26F2831188f517c26ae66b",
+    "eip7702": "0xe8B5E0C0908aE5015dBC6a0b6c60e6D805f0bf53"
+  },
+  "finishedAt": "2026-12-28T16:40:18.747Z",
+  "extensionId": "nffleddoggcagpfclfcjgcogchabmlda",
+  "passkey": {
+    "account": "0xbdbf4A05f742b10499906164102c57759302395d",
+    "userOpHash": "0xdb63a12a769341730dedbb32be703eab121e771aae3225e8acbefa2fbabb3cb7",
+    "txHash": "0x881aeec269a686dd0ac348591f3665196c075a1f5e26256c1af638e0fb8bf73d",
+    "recipient": "0xE22e3898Db1d01228B26F2831188f517c26ae66b",
+    "recipientBalanceWei": "10000000000000000",
+    "accountBalanceAfterWei": "0"
+  },
+  "eip7702": {
+    "address": "0x90631D7e375babF79E157377798d1C40BC7DF64c",
+    "code": "0xef01000ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+    "userOpHash": "0x0e001c3d83f5724018e72536d3ed3fb8ebd851703ac1534ca6d1ebf9fec9f6d7",
+    "txHash": "0x5b4956a20402bdb4b81e88204f929a7d2eaa0972bb72200c3d5424c012e8d926",
+    "recipient": "0xe8B5E0C0908aE5015dBC6a0b6c60e6D805f0bf53",
+    "recipientBalanceWei": "20000000000000000",
+    "ownerBalanceAfterWei": "29986619417897665",
+    "ownerBalanceAfter": "0.029986619417897665"
+  },
+  "consoleErrors": []
+}

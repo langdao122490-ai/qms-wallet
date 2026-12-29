@@ -1,0 +1,109 @@
+{
+  "startedAt": "2026-12-28T14:43:29.577Z",
+  "network": "QMS Testnet 19480",
+  "steps": [
+    {
+      "name": "production-build-ready",
+      "at": "2026-12-28T14:43:30.483Z",
+      "data": {
+        "hostPermissions": [
+          "https://api.etherscan.io/*",
+          "https://ethereum-sepolia-rpc.publicnode.com/*",
+          "https://rpc.testnet.qms.finance/*",
+          "https://testnet.qmsscan.io/*"
+        ],
+        "probeBalance": "8.79996126005766062"
+      }
+    },
+    {
+      "name": "wallet-created-backup-confirmed",
+      "at": "2026-12-28T14:43:34.134Z"
+    },
+    {
+      "name": "extension-address",
+      "at": "2026-12-28T14:43:34.229Z",
+      "data": {
+        "address": "0xF71601297a455C0e72b5c14b50Eb54dd206D3f0C"
+      }
+    },
+    {
+      "name": "funded-from-m0-probe",
+      "at": "2026-12-28T14:43:51.903Z",
+      "data": {
+        "hash": "0xa6bb3257c0a859dc9bd7179ee4ddd1e9b0e8bc713d2fad484a934c4212acca9c",
+        "from": "0xC9C35C7bE2559C085640Bb21f5BB60e87cF4750D",
+        "to": "0xF71601297a455C0e72b5c14b50Eb54dd206D3f0C",
+        "amountWei": "200000000000000000",
+        "amount": "0.2",
+        "blockNumber": 242106,
+        "finalizedBlock": 242106,
+        "nonce": 11,
+        "gasLimit": "25200",
+        "maxFeePerGas": "107624112"
+      }
+    },
+    {
+      "name": "real-balance-visible",
+      "at": "2026-12-28T14:43:52.132Z",
+      "data": {
+        "text": "0.2 QMS"
+      }
+    },
+    {
+      "name": "real-send-broadcast",
+      "at": "2026-12-28T14:43:54.435Z",
+      "data": {
+        "hash": "0xeb17e5757bf8b72bbca470bb017a1bbea35ca900ead2e028df8076a61edcf556",
+        "warnings": [
+          "This address has no transaction history or contract code on this chain. Double-check it."
+        ]
+      }
+    },
+    {
+      "name": "real-send-finalized",
+      "at": "2026-12-28T14:44:17.498Z",
+      "data": {
+        "hash": "0xeb17e5757bf8b72bbca470bb017a1bbea35ca900ead2e028df8076a61edcf556",
+        "block": 242111,
+        "finalizedBlock": 242112,
+        "gasUsed": 21000,
+        "effectiveGasPrice": "0x66a36a9"
+      }
+    },
+    {
+      "name": "lock-unlock-roundtrip",
+      "at": "2026-12-28T14:44:17.683Z",
+      "data": {
+        "address": "0xF71601297a455C0e72b5c14b50Eb54dd206D3f0C"
+      }
+    },
+    {
+      "name": "sepolia-switch-read-path",
+      "at": "2026-12-28T14:44:21.290Z",
+      "data": {
+        "selected": "11155111",
+        "homeText": "ETH on Sepolia 0 ETH 0xF71601297a…206D3f0C Copy ↑ Send ↓ Receive ACTIVITY Details → Explorer history is unavailable: Etherscan API key not set. Only local records are shown; balance comes directly from RPC. No transactions yet for this account on Sepolia. Keys are generated and encrypted inside the background service worker. Only seed-backed accounts are supported in M1."
+      }
+    }
+  ],
+  "screenshots": [
+    "docs/screenshots/11-live-qms-funded.png",
+    "docs/screenshots/12-live-qms-send-review.png",
+    "docs/screenshots/13-live-qms-broadcast.png",
+    "docs/screenshots/14-live-qms-activity-finalized.png",
+    "docs/screenshots/15-live-sepolia-home.png"
+  ],
+  "ok": true,
+  "finishedAt": "2026-12-28T14:44:21.290Z",
+  "address": "0xF71601297a455C0e72b5c14b50Eb54dd206D3f0C",
+  "fundHash": "0xa6bb3257c0a859dc9bd7179ee4ddd1e9b0e8bc713d2fad484a934c4212acca9c",
+  "sendHash": "0xeb17e5757bf8b72bbca470bb017a1bbea35ca900ead2e028df8076a61edcf556",
+  "blockNumber": 242111,
+  "finalizedBlock": 242112,
+  "sepolia": {
+    "selected": "11155111",
+    "homeText": "ETH on Sepolia 0 ETH 0xF71601297a…206D3f0C Copy ↑ Send ↓ Receive ACTIVITY Details → Explorer history is unavailable: Etherscan API key not set. Only local records are shown; balance comes directly from RPC. No transactions yet for this account on Sepolia. Keys are generated and encrypted inside the background service worker. Only seed-backed accounts are supported in M1.",
+    "liveTransfer": "not executed: no Sepolia test ETH available"
+  },
+  "consoleErrors": []
+}

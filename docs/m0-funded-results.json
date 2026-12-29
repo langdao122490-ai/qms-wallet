@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-28T14:07:04.563Z",
+    "rpc": "https://rpc.testnet.qms.finance",
+    "explorer": "https://testnet.qmsscan.io",
+    "chainId": 19480,
+    "sender": "0xC9C35C7bE2559C085640Bb21f5BB60e87cF4750D",
+    "purpose": "QMS Testnet M0 funded probe; testnet-only key under .secrets, never printed",
+    "nativeBalanceStartWei": "9999981848764195330",
+    "nativeBalanceStart": "9.99998184876419533",
+    "nativeBalanceFinalWei": "9999972560588685620",
+    "nativeBalanceFinal": "9.99997256058868562"
+  },
+  "contract": {
+    "name": "M0Probe",
+    "sourceFile": "packages/contracts/src/M0Probe.sol",
+    "compilerVersion": "v0.8.39+commit.ce47f2c8",
+    "evmVersion": "prague",
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "deployedAddress": "0xab6160c12531322503f4474a2e9cf624e0fde4db",
+    "deployedCodeHash": "0x09986a5e3aca425fa3bd05cb318f06d81b1a126d4d2c7d5df0a39edeacece5bf",
+    "deployedCodeBytes": 363
+  },
+  "deployment": {
+    "hash": "0x3ff066bb1c6a2b040a960165ff9e21c963a70b0d827bb4842d86072a59097993",
+    "sentAt": "2026-12-28T14:03:28.106Z",
+    "nonce": 0,
+    "gasEstimate": "132905",
+    "gasLimit": "159486",
+    "compilerVersion": "v0.8.39+commit.ce47f2c8",
+    "constructorArgs": "",
+    "receipt": {
+      "transactionHash": "0x3ff066bb1c6a2b040a960165ff9e21c963a70b0d827bb4842d86072a59097993",
+      "blockNumber": 241853,
+      "blockHash": "0x170b18ab58fbcb9815b36fe66c68fbc178ef5b70b7d01326b3349f07c02e3c7f",
+      "status": "success",
+      "from": "0xc9c35c7be2559c085640bb21f5bb60e87cf4750d",
+      "to": null,
+      "contractAddress": "0xab6160c12531322503f4474a2e9cf624e0fde4db",
+      "gasUsed": "131799",
+      "effectiveGasPrice": "107624105",
+      "type": "0x2",
+      "logsCount": 0,
+      "feeQuote": {
+        "latestBlock": 241852,
+        "latestBaseFeePerGas": "8",
+        "nextBaseFeePerGas": "7",
+        "maxPriorityFeePerGas": "107624098",
+        "maxFeePerGas": "107624112",
+        "rule": "maxFeePerGas = 2 * nextBaseFee + maxPriorityFeePerGas"
+      }
+    },
+    "finality": {
+      "finalizedBlock": 241853,
+      "finalizedHash": "0x170b18ab58fbcb9815b36fe66c68fbc178ef5b70b7d01326b3349f07c02e3c7f",
+      "waitedMs": 56675
+    },
+    "address": "0xab6160c12531322503f4474a2e9cf624e0fde4db",
+    "deployedCodeHash": "0x09986a5e3aca425fa3bd05cb318f06d81b1a126d4d2c7d5df0a39edeacece5bf"
+  },
+  "verification": {
+    "endpoint": "https://testnet.qmsscan.io/api/v2/smart-contracts/0xab6160c12531322503f4474a2e9cf624e0fde4db/verification/via/standard-input",
+    "submittedAt": "2026-12-28T14:04:37.714Z",
+    "compilerVersion": "v0.8.39+commit.ce47f2c8",
+    "submitStatus": 200,
+    "submitBody": {
+      "message": "Smart-contract verification started"
+    },
+    "verified": true,
+    "waitedMs": 7346,
+    "finalStatus": null,
+    "isVerified": true,
+    "isFullyVerified": true,
+    "verifiedAt": "2026-12-28T14:04:44.893096Z",
+    "sourceCodePresent": true,
+    "name": "M0Probe",
+    "compilerVersionReported": "v0.8.39+commit.ce47f2c8"
+  },
+  "type4": {
+    "hash": "0x012ea9a36eccda68184f154744fb7d1dbf5f3e2cb376ed42465d8469889354fc",
+    "sentAt": "2026-12-28T14:06:01.965Z",
+    "nonce": 3,
+    "authorization": {
+      "chainId": 19480,
+      "address": "0xab6160c12531322503f4474a2e9cf624e0fde4db",
+      "nonce": 4,
+      "yParity": 1
+    },
+    "gasLimit": "200000",
+    "calldata": "setValue(42)",
+    "data": "0x55241077000000000000000000000000000000000000000000000000000000000000002a",
+    "note": "self-authorization: auth.nonce = tx.nonce + 1 per EIP-7702 ordering; calldata executes through the new delegation",
+    "receipt": {
+      "transactionHash": "0x012ea9a36eccda68184f154744fb7d1dbf5f3e2cb376ed42465d8469889354fc",
+      "blockNumber": 241861,
+      "blockHash": "0x5c498649cf987753e07f8da0bf995adf4840845dda1db8b2a97135f737daa1a3",
+      "status": "success",
+      "from": "0xc9c35c7be2559c085640bb21f5bb60e87cf4750d",
+      "to": "0xc9c35c7be2559c085640bb21f5bb60e87cf4750d",
+      "contractAddress": null,
+      "gasUsed": "57951",
+      "effectiveGasPrice": "107624105",
+      "type": "0x4",
+      "logsCount": 1,
+      "feeQuote": {
+        "latestBlock": 241859,
+        "latestBaseFeePerGas": "7",
+        "nextBaseFeePerGas": "7",
+        "maxPriorityFeePerGas": "107624098",
+        "maxFeePerGas": "107624112",
+        "rule": "maxFeePerGas = 2 * nextBaseFee + maxPriorityFeePerGas"
+      }
+    },
+    "finality": {
+      "finalizedBlock": 241861,
+      "finalizedHash": "0x5c498649cf987753e07f8da0bf995adf4840845dda1db8b2a97135f737daa1a3",
+      "waitedMs": 26338
+    },
+    "delegationDesignatorExpected": "0xef0100ab6160c12531322503f4474a2e9cf624e0fde4db",
+    "delegationDesignatorObserved": "0xef0100ab6160c12531322503f4474a2e9cf624e0fde4db",
+    "delegationActive": true,
+    "afterType4Value": "42",
+    "eoaNonceAfterType4": 5,
+    "callHash": "0xeb787990ec7c7ff3cfbc99f79a5fd05a1fe850e73f1e46098f5fef54e39b29a4",
+    "call": {
+      "hash": "0xeb787990ec7c7ff3cfbc99f79a5fd05a1fe850e73f1e46098f5fef54e39b29a4",
+      "sentAt": "2026-12-28T14:06:36.026Z",
+      "nonce": 5,
+      "gasEstimate": "28698",
+      "gasLimit": "34438",
+      "receipt": {
+        "transactionHash": "0xeb787990ec7c7ff3cfbc99f79a5fd05a1fe850e73f1e46098f5fef54e39b29a4",
+        "blockNumber": 241865,
+        "blockHash": "0xeee21ad1bc2393e96718919a118e06fb09020ff07ad24159a71b9eb632180d0f",
+        "status": "success",
+        "from": "0xc9c35c7be2559c085640bb21f5bb60e87cf4750d",
+        "to": "0xc9c35c7be2559c085640bb21f5bb60e87cf4750d",
+        "contractAddress": null,
+        "gasUsed": "28351",
+        "effectiveGasPrice": "107624105",
+        "type": "0x2",
+        "logsCount": 1,
+        "feeQuote": {
+          "latestBlock": 241863,
+          "latestBaseFeePerGas": "7",
+          "nextBaseFeePerGas": "7",
+          "maxPriorityFeePerGas": "107624098",
+          "maxFeePerGas": "107624112",
+          "rule": "maxFeePerGas = 2 * nextBaseFee + maxPriorityFeePerGas"
+        }
+      },
+      "finality": {
+        "finalizedBlock": 241865,
+        "finalizedHash": "0xeee21ad1bc2393e96718919a118e06fb09020ff07ad24159a71b9eb632180d0f",
+        "waitedMs": 21888
+      }
+    },
+    "afterCall": {
+      "valueReturned": "77",
+      "storageSlot0": "0x000000000000000000000000000000000000000000000000000000000000004d",
+      "codeAfterCall": "0xef0100ab6160c12531322503f4474a2e9cf624e0fde4db",
+      "delegationStillActive": true,
+      "eoaNonceAfter": 6,
+      "callLogsCount": 1,
+      "expectedValue": "77",
+      "passed": true
+    }
+  },
+  "type4RevertedAttempts": [
+    {
+      "hash": "0xb05d4ddeb6ee7e9ff32f6710b696f50ec8b4014bd643536b241cb585d490c6d3",
+      "sentAt": "2026-12-28T14:04:47.093Z",
+      "nonce": 1,
+      "authorization": {
+        "chainId": 19480,
+        "address": "0xab6160c12531322503f4474a2e9cf624e0fde4db",
+        "nonce": 2,
+        "yParity": 0
+      },
+      "gasLimit": "150000",
+      "note": "self-authorization: auth.nonce = tx.nonce + 1 per EIP-7702 ordering",
+      "receipt": {
+        "transactionHash": "0xb05d4ddeb6ee7e9ff32f6710b696f50ec8b4014bd643536b241cb585d490c6d3",
+        "blockNumber": 241857,
+        "blockHash": "0x8f9fea6aaf5b99d9ec088b0cfb8d3fc2bed16f7fd342a8c95995c1f716d54c31",
+        "status": "reverted",
+        "from": "0xc9c35c7be2559c085640bb21f5bb60e87cf4750d",
+        "to": "0xc9c35c7be2559c085640bb21f5bb60e87cf4750d",
+        "contractAddress": null,
+        "gasUsed": "36855",
+        "effectiveGasPrice": "107624105",
+        "type": "0x4",
+        "logsCount": 0,
+        "feeQuote": {
+          "latestBlock": 241855,
+          "latestBaseFeePerGas": "7",
+          "nextBaseFeePerGas": "7",
+          "maxPriorityFeePerGas": "107624098",
+          "maxFeePerGas": "107624112",
+          "rule": "maxFeePerGas = 2 * nextBaseFee + maxPriorityFeePerGas"
+        }
+      },
+      "finality": {
+        "finalizedBlock": 241857,
+        "finalizedHash": "0x8f9fea6aaf5b99d9ec088b0cfb8d3fc2bed16f7fd342a8c95995c1f716d54c31",
+        "waitedMs": 13813
+      },
+      "failureReason": "Empty-calldata call to the freshly delegated EOA executed M0Probe, which has no receive/fallback, so the execution reverted; EIP-7702 delegation was still applied and the account nonce advanced."
+    }
+  ]
+}

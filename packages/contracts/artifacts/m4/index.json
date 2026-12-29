@@ -1,0 +1,9 @@
+{
+  "compiler": "0.8.39+commit.ce47f2c8.Emscripten.clang",
+  "builtAt": "2026-12-29T06:28:45.129Z",
+  "contracts": [
+    "PQVerifierRegistry: 1051 bytes",
+    "PQVerifierStub: 441 bytes"
+  ],
+  "status": "interface-only; awaiting QMS account-level PQ scheme specification"
+}

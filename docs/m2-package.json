@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-29T08:19:25.432Z",
+  "file": "artifacts/qms-wallet-0.1.0.zip",
+  "bytes": 344280,
+  "sha256": "92bc8b90e6aed983c9c643bc9d5e4959ae43b265f0715d367753ddcf67df28f4",
+  "name": "QMS Wallet",
+  "version": "0.1.0",
+  "manifestVersion": 3,
+  "minimumChromeVersion": "111",
+  "files": [
+    "approval.css",
+    "approval.html",
+    "approval.js",
+    "background.js",
+    "content.js",
+    "icons/icon-128.png",
+    "icons/icon-16.png",
+    "icons/icon-32.png",
+    "icons/icon-48.png",
+    "inject.js",
+    "manifest.json",
+    "popup.css",
+    "popup.html",
+    "popup.js"
+  ],
+  "permissions": [
+    "storage",
+    "alarms",
+    "clipboardWrite"
+  ],
+  "hostPermissions": [
+    "https://api.etherscan.io/*",
+    "https://ethereum-sepolia-rpc.publicnode.com/*",
+    "https://rpc.testnet.qms.finance/*",
+    "https://testnet.qmsscan.io/*"
+  ],
+  "optionalHostPermissions": [
+    "https://*/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "note": "Zip contains the built production extension only. Load it by extracting it and using chrome://extensions > Load unpacked."
+}

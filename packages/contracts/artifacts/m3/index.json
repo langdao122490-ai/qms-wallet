@@ -1,0 +1,15 @@
+{
+  "compiler": "0.8.39+commit.ce47f2c8.Emscripten.clang",
+  "builtAt": "2026-12-28T16:10:53.073Z",
+  "contracts": [
+    "ECDSAVerifier: 788 bytes",
+    "PasskeyVerifier: 3241 bytes",
+    "QmsPaymaster: 2493 bytes",
+    "SmartAccount: 3064 bytes",
+    "SmartAccountFactory: 4206 bytes"
+  ],
+  "warnings": [
+    "Warning: Unused function parameter. Remove or comment out the variable name to silence this warning.\n  --> m3/SmartAccountFactory.sol:15:25:\n   |\n15 |     function getAddress(address verifier, bytes calldata verifierData, uint256 salt) external view returns (address) {\n   |                         ^^^^^^^^^^^^^^^^\n\n",
+    "Warning: Unused function parameter. Remove or comment out the variable name to silence this warning.\n  --> m3/SmartAccountFactory.sol:15:43:\n   |\n15 |     function getAddress(address verifier, bytes calldata verifierData, uint256 salt) external view returns (address) {\n   |                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\n"
+  ]
+}

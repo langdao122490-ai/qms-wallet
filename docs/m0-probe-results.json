@@ -1,0 +1,1759 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-28T13:49:50.553Z",
+    "rpcUrl": "https://rpc.testnet.qms.finance",
+    "explorer": "https://testnet.qmsscan.io",
+    "chainIdExpected": 19480,
+    "note": "All on-chain values below are live observations. See docs/qms-findings.md for interpretation."
+  },
+  "rpc": {
+    "basic": {
+      "web3_clientVersion": "Geth/v10.0.0/drpc",
+      "eth_chainId": "0x4c18",
+      "net_version": "19480",
+      "eth_blockNumber": "0x3b064",
+      "eth_syncing": false,
+      "eth_accounts": [],
+      "eth_coinbase": "0x0000000000000000000000000000000000000000",
+      "eth_mining": false,
+      "eth_hashrate": "0x0",
+      "eth_protocolVersion": "0x5"
+    },
+    "chainIdHex": "0x4c18",
+    "chainId": 19480,
+    "chainIdMatches": true
+  },
+  "blocks": {
+    "sampleSize": 48,
+    "fromBlock": 241721,
+    "toBlock": 241768,
+    "timestamps": [
+      {
+        "number": 241721,
+        "timestamp": 1798465345,
+        "iso": "2026-12-28T13:42:25.000Z",
+        "txCount": 25
+      },
+      {
+        "number": 241722,
+        "timestamp": 1798465348,
+        "iso": "2026-12-28T13:42:28.000Z",
+        "txCount": 41
+      },
+      {
+        "number": 241723,
+        "timestamp": 1798465355,
+        "iso": "2026-12-28T13:42:35.000Z",
+        "txCount": 52
+      },
+      {
+        "number": 241724,
+        "timestamp": 1798465358,
+        "iso": "2026-12-28T13:42:38.000Z",
+        "txCount": 25
+      },
+      {
+        "number": 241725,
+        "timestamp": 1798465361,
+        "iso": "2026-12-28T13:42:41.000Z",
+        "txCount": 33
+      },
+      {
+        "number": 241726,
+        "timestamp": 1798465362,
+        "iso": "2026-12-28T13:42:42.000Z",
+        "txCount": 18
+      },
+      {
+        "number": 241727,
+        "timestamp": 1798465364,
+        "iso": "2026-12-28T13:42:44.000Z",
+        "txCount": 33
+      },
+      {
+        "number": 241728,
+        "timestamp": 1798465366,
+        "iso": "2026-12-28T13:42:46.000Z",
+        "txCount": 27
+      },
+      {
+        "number": 241729,
+        "timestamp": 1798465373,
+        "iso": "2026-12-28T13:42:53.000Z",
+        "txCount": 85
+      },
+      {
+        "number": 241730,
+        "timestamp": 1798465379,
+        "iso": "2026-12-28T13:42:59.000Z",
+        "txCount": 41
+      },
+      {
+        "number": 241731,
+        "timestamp": 1798465388,
+        "iso": "2026-12-28T13:43:08.000Z",
+        "txCount": 71
+      },
+      {
+        "number": 241732,
+        "timestamp": 1798465394,
+        "iso": "2026-12-28T13:43:14.000Z",
+        "txCount": 50
+      },
+      {
+        "number": 241733,
+        "timestamp": 1798465418,
+        "iso": "2026-12-28T13:43:38.000Z",
+        "txCount": 166
+      },
+      {
+        "number": 241734,
+        "timestamp": 1798465434,
+        "iso": "2026-12-28T13:43:54.000Z",
+        "txCount": 2
+      },
+      {
+        "number": 241735,
+        "timestamp": 1798465443,
+        "iso": "2026-12-28T13:44:03.000Z",
+        "txCount": 102
+      },
+      {
+        "number": 241736,
+        "timestamp": 1798465460,
+        "iso": "2026-12-28T13:44:20.000Z",
+        "txCount": 146
+      },
+      {
+        "number": 241737,
+        "timestamp": 1798465480,
+        "iso": "2026-12-28T13:44:40.000Z",
+        "txCount": 102
+      },
+      {
+        "number": 241738,
+        "timestamp": 1798465501,
+        "iso": "2026-12-28T13:45:01.000Z",
+        "txCount": 26
+      },
+      {
+        "number": 241739,
+        "timestamp": 1798465504,
+        "iso": "2026-12-28T13:45:04.000Z",
+        "txCount": 21
+      },
+      {
+        "number": 241740,
+        "timestamp": 1798465506,
+        "iso": "2026-12-28T13:45:06.000Z",
+        "txCount": 31
+      },
+      {
+        "number": 241741,
+        "timestamp": 1798465511,
+        "iso": "2026-12-28T13:45:11.000Z",
+        "txCount": 45
+      },
+      {
+        "number": 241742,
+        "timestamp": 1798465513,
+        "iso": "2026-12-28T13:45:13.000Z",
+        "txCount": 35
+      },
+      {
+        "number": 241743,
+        "timestamp": 1798465516,
+        "iso": "2026-12-28T13:45:16.000Z",
+        "txCount": 39
+      },
+      {
+        "number": 241744,
+        "timestamp": 1798465519,
+        "iso": "2026-12-28T13:45:19.000Z",
+        "txCount": 132
+      },
+      {
+        "number": 241745,
+        "timestamp": 1798465538,
+        "iso": "2026-12-28T13:45:38.000Z",
+        "txCount": 14
+      },
+      {
+        "number": 241746,
+        "timestamp": 1798465541,
+        "iso": "2026-12-28T13:45:41.000Z",
+        "txCount": 27
+      },
+      {
+        "number": 241747,
+        "timestamp": 1798465544,
+        "iso": "2026-12-28T13:45:44.000Z",
+        "txCount": 35
+      },
+      {
+        "number": 241748,
+        "timestamp": 1798465546,
+        "iso": "2026-12-28T13:45:46.000Z",
+        "txCount": 123
+      },
+      {
+        "number": 241749,
+        "timestamp": 1798465566,
+        "iso": "2026-12-28T13:46:06.000Z",
+        "txCount": 24
+      },
+      {
+        "number": 241750,
+        "timestamp": 1798465573,
+        "iso": "2026-12-28T13:46:13.000Z",
+        "txCount": 130
+      },
+      {
+        "number": 241751,
+        "timestamp": 1798465588,
+        "iso": "2026-12-28T13:46:28.000Z",
+        "txCount": 10
+      },
+      {
+        "number": 241752,
+        "timestamp": 1798465596,
+        "iso": "2026-12-28T13:46:36.000Z",
+        "txCount": 139
+      },
+      {
+        "number": 241753,
+        "timestamp": 1798465618,
+        "iso": "2026-12-28T13:46:58.000Z",
+        "txCount": 18
+      },
+      {
+        "number": 241754,
+        "timestamp": 1798465629,
+        "iso": "2026-12-28T13:47:09.000Z",
+        "txCount": 104
+      },
+      {
+        "number": 241755,
+        "timestamp": 1798465646,
+        "iso": "2026-12-28T13:47:26.000Z",
+        "txCount": 151
+      },
+      {
+        "number": 241756,
+        "timestamp": 1798465672,
+        "iso": "2026-12-28T13:47:52.000Z",
+        "txCount": 151
+      },
+      {
+        "number": 241757,
+        "timestamp": 1798465693,
+        "iso": "2026-12-28T13:48:13.000Z",
+        "txCount": 12
+      },
+      {
+        "number": 241758,
+        "timestamp": 1798465696,
+        "iso": "2026-12-28T13:48:16.000Z",
+        "txCount": 28
+      },
+      {
+        "number": 241759,
+        "timestamp": 1798465706,
+        "iso": "2026-12-28T13:48:26.000Z",
+        "txCount": 83
+      },
+      {
+        "number": 241760,
+        "timestamp": 1798465708,
+        "iso": "2026-12-28T13:48:28.000Z",
+        "txCount": 18
+      },
+      {
+        "number": 241761,
+        "timestamp": 1798465713,
+        "iso": "2026-12-28T13:48:33.000Z",
+        "txCount": 57
+      },
+      {
+        "number": 241762,
+        "timestamp": 1798465714,
+        "iso": "2026-12-28T13:48:34.000Z",
+        "txCount": 111
+      },
+      {
+        "number": 241763,
+        "timestamp": 1798465727,
+        "iso": "2026-12-28T13:48:47.000Z",
+        "txCount": 130
+      },
+      {
+        "number": 241764,
+        "timestamp": 1798465750,
+        "iso": "2026-12-28T13:49:10.000Z",
+        "txCount": 129
+      },
+      {
+        "number": 241765,
+        "timestamp": 1798465779,
+        "iso": "2026-12-28T13:49:39.000Z",
+        "txCount": 159
+      },
+      {
+        "number": 241766,
+        "timestamp": 1798465792,
+        "iso": "2026-12-28T13:49:52.000Z",
+        "txCount": 3
+      },
+      {
+        "number": 241767,
+        "timestamp": 1798465793,
+        "iso": "2026-12-28T13:49:53.000Z",
+        "txCount": 4
+      },
+      {
+        "number": 241768,
+        "timestamp": 1798465794,
+        "iso": "2026-12-28T13:49:54.000Z",
+        "txCount": 9
+      }
+    ],
+    "blockIntervalsSeconds": [
+      3,
+      7,
+      3,
+      3,
+      1,
+      2,
+      2,
+      7,
+      6,
+      9,
+      6,
+      24,
+      16,
+      9,
+      17,
+      20,
+      21,
+      3,
+      2,
+      5,
+      2,
+      3,
+      3,
+      19,
+      3,
+      3,
+      2,
+      20,
+      7,
+      15,
+      8,
+      22,
+      11,
+      17,
+      26,
+      21,
+      3,
+      10,
+      2,
+      5,
+      1,
+      13,
+      23,
+      29,
+      13,
+      1,
+      1
+    ],
+    "blockIntervalStats": {
+      "n": 47,
+      "mean": 9.55,
+      "median": 7,
+      "min": 1,
+      "max": 29,
+      "stdev": 8.1
+    },
+    "totalBlockSpanSeconds": 449,
+    "txTypeCounts": {
+      "0": 1539,
+      "2": 1478
+    },
+    "transactionsPerBlock": {
+      "mean": 62.85,
+      "max": 166
+    },
+    "gasUsedPct": {
+      "mean": 16.85,
+      "max": 42.67
+    },
+    "baseFeesGwei": [
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008"
+    ],
+    "nextBaseFeesGwei": [
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008",
+      "0.000000008"
+    ],
+    "mixHashValues": [
+      "0x0000000000000000000000000000000000000000000000000000000000000000"
+    ],
+    "difficultyValues": [
+      "0x0"
+    ],
+    "nonceValues": [
+      "0x0000000000000000"
+    ],
+    "withdrawals": {
+      "blocksWithWithdrawals": 48,
+      "zeroTxBlocksWithWithdrawals": 0,
+      "sampleRecipients": [
+        "0x0000000000000000000000000000000000000103",
+        "0x0000000000000000000000000000000000000101",
+        "0x0000000000000000000000000000000000000102"
+      ],
+      "firstWithdrawalBlock": {
+        "number": 241721,
+        "txCount": 25,
+        "withdrawals": [
+          {
+            "index": "0x6a64e",
+            "validatorIndex": "0x0",
+            "address": "0x0000000000000000000000000000000000000103",
+            "amountWei": "0x8093cc314",
+            "amount": "34.514715412"
+          },
+          {
+            "index": "0x6a64f",
+            "validatorIndex": "0x0",
+            "address": "0x0000000000000000000000000000000000000103",
+            "amountWei": "0x92f20def",
+            "amount": "2.465336815"
+          }
+        ],
+        "miner": "0x0000000000000000000000000000000000000101"
+      }
+    },
+    "blockRewardObservation": [],
+    "baseFeeTransitionCheck": {
+      "allMatch": true,
+      "mismatches": [],
+      "checks": [
+        {
+          "parent": 241721,
+          "child": 241722,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 7.12,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241722,
+          "child": 241723,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 11.79,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241723,
+          "child": 241724,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 15.68,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241724,
+          "child": 241725,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 5.77,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241725,
+          "child": 241726,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 8.37,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241726,
+          "child": 241727,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 4.66,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241727,
+          "child": 241728,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 9.78,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241728,
+          "child": 241729,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 7.72,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241729,
+          "child": 241730,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 22.14,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241730,
+          "child": 241731,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 9.6,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241731,
+          "child": 241732,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 18.81,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241732,
+          "child": 241733,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 12.69,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241733,
+          "child": 241734,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 42.67,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241734,
+          "child": 241735,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 0.34,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241735,
+          "child": 241736,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 28.4,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241736,
+          "child": 241737,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 40.53,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241737,
+          "child": 241738,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 28.4,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241738,
+          "child": 241739,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 6.66,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241739,
+          "child": 241740,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 6.15,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241740,
+          "child": 241741,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 8.38,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241741,
+          "child": 241742,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 11.51,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241742,
+          "child": 241743,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 11.54,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241743,
+          "child": 241744,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 10.57,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241744,
+          "child": 241745,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 34.28,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241745,
+          "child": 241746,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 3.89,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241746,
+          "child": 241747,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 8.47,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241747,
+          "child": 241748,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 10.37,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241748,
+          "child": 241749,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 31.95,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241749,
+          "child": 241750,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 4.69,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241750,
+          "child": 241751,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 37.16,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241751,
+          "child": 241752,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 2.1,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241752,
+          "child": 241753,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 38.38,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241753,
+          "child": 241754,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 3.48,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241754,
+          "child": 241755,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 28.92,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241755,
+          "child": 241756,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 38.86,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241756,
+          "child": 241757,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 37.68,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241757,
+          "child": 241758,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 2.21,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241758,
+          "child": 241759,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 8.6,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241759,
+          "child": 241760,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 22.68,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241760,
+          "child": 241761,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 9.68,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241761,
+          "child": 241762,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 16.2,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241762,
+          "child": 241763,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 27.81,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241763,
+          "child": 241764,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 32.35,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241764,
+          "child": 241765,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 33.68,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241765,
+          "child": 241766,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 42.43,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241766,
+          "child": 241767,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 0.72,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        },
+        {
+          "parent": 241767,
+          "child": 241768,
+          "parentBaseFeeGwei": "0.000000008",
+          "parentGasUsedPct": 0.62,
+          "predictedNextBaseFeeGwei": "0.000000008",
+          "actualChildBaseFeeGwei": "0.000000008",
+          "deltaWei": "0"
+        }
+      ]
+    }
+  },
+  "finality": {
+    "samples": [
+      {
+        "at": "2026-12-28T13:49:57.805Z",
+        "latest": 241768,
+        "safe": 241766,
+        "finalized": 241766,
+        "latestHash": "0x0051c0ebc42e4ebc1c2039a436725931ea34d71d32678afb4ba8419cf45f03f5",
+        "safeHash": "0xb56bf8bf8a3ae1fd001a6fe08c764b8de9ea1a022a9315fded5d25c94bce9ebc",
+        "finalizedHash": "0xb56bf8bf8a3ae1fd001a6fe08c764b8de9ea1a022a9315fded5d25c94bce9ebc",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      },
+      {
+        "at": "2026-12-28T13:50:03.122Z",
+        "latest": 241768,
+        "safe": 241766,
+        "finalized": 241766,
+        "latestHash": "0x0051c0ebc42e4ebc1c2039a436725931ea34d71d32678afb4ba8419cf45f03f5",
+        "safeHash": "0xb56bf8bf8a3ae1fd001a6fe08c764b8de9ea1a022a9315fded5d25c94bce9ebc",
+        "finalizedHash": "0xb56bf8bf8a3ae1fd001a6fe08c764b8de9ea1a022a9315fded5d25c94bce9ebc",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      },
+      {
+        "at": "2026-12-28T13:50:08.416Z",
+        "latest": 241769,
+        "safe": 241767,
+        "finalized": 241767,
+        "latestHash": "0x195303d83766d8e87d2044e827617ee9a32a155cca3997d0690e3562f2d425cc",
+        "safeHash": "0xa2caef4b48504b5931d1891c4e2fadc93d430d148b4973b65b2d1b6743f25cdb",
+        "finalizedHash": "0xa2caef4b48504b5931d1891c4e2fadc93d430d148b4973b65b2d1b6743f25cdb",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      },
+      {
+        "at": "2026-12-28T13:50:13.965Z",
+        "latest": 241769,
+        "safe": 241767,
+        "finalized": 241767,
+        "latestHash": "0x195303d83766d8e87d2044e827617ee9a32a155cca3997d0690e3562f2d425cc",
+        "safeHash": "0xa2caef4b48504b5931d1891c4e2fadc93d430d148b4973b65b2d1b6743f25cdb",
+        "finalizedHash": "0xa2caef4b48504b5931d1891c4e2fadc93d430d148b4973b65b2d1b6743f25cdb",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      },
+      {
+        "at": "2026-12-28T13:50:19.339Z",
+        "latest": 241770,
+        "safe": 241768,
+        "finalized": 241768,
+        "latestHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7",
+        "safeHash": "0x0051c0ebc42e4ebc1c2039a436725931ea34d71d32678afb4ba8419cf45f03f5",
+        "finalizedHash": "0x0051c0ebc42e4ebc1c2039a436725931ea34d71d32678afb4ba8419cf45f03f5",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      },
+      {
+        "at": "2026-12-28T13:50:25.502Z",
+        "latest": 241770,
+        "safe": 241768,
+        "finalized": 241768,
+        "latestHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7",
+        "safeHash": "0x0051c0ebc42e4ebc1c2039a436725931ea34d71d32678afb4ba8419cf45f03f5",
+        "finalizedHash": "0x0051c0ebc42e4ebc1c2039a436725931ea34d71d32678afb4ba8419cf45f03f5",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      },
+      {
+        "at": "2026-12-28T13:50:32.079Z",
+        "latest": 241771,
+        "safe": 241769,
+        "finalized": 241769,
+        "latestHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3",
+        "safeHash": "0x195303d83766d8e87d2044e827617ee9a32a155cca3997d0690e3562f2d425cc",
+        "finalizedHash": "0x195303d83766d8e87d2044e827617ee9a32a155cca3997d0690e3562f2d425cc",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      },
+      {
+        "at": "2026-12-28T13:50:38.404Z",
+        "latest": 241771,
+        "safe": 241769,
+        "finalized": 241769,
+        "latestHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3",
+        "safeHash": "0x195303d83766d8e87d2044e827617ee9a32a155cca3997d0690e3562f2d425cc",
+        "finalizedHash": "0x195303d83766d8e87d2044e827617ee9a32a155cca3997d0690e3562f2d425cc",
+        "safeEqualsFinalized": true,
+        "lagLatestMinusFinalized": 2
+      }
+    ],
+    "allSafeEqualFinalized": true,
+    "lagStats": {
+      "min": 2,
+      "max": 2,
+      "mean": 2
+    },
+    "finalizedAdvancedBy": 3,
+    "latestAdvancedBy": 3,
+    "observedSeconds": 40.6,
+    "note": "Lag is an observation from 8 samples over ~35s, not a guaranteed finality time."
+  },
+  "fees": {
+    "latestBlock": 241771,
+    "latestBaseFeeWei": "8",
+    "latestBaseFeeGwei": "0.000000008",
+    "predictedNextBaseFeeWei": "8",
+    "predictedNextBaseFeeGwei": "0.000000008",
+    "gasPriceWei": "107624114",
+    "gasPriceGwei": "0.107624114",
+    "maxPriorityFeePerGasWei": "107624098",
+    "maxPriorityFeePerGasGwei": "0.107624098",
+    "maxPriorityFeePerGasError": null,
+    "gasPriceMinus2xLatestBaseWei": "107624098",
+    "gasPriceMinus2xLatestBaseGwei": "0.107624098",
+    "qmsRuleCheck": {
+      "expectedGasPriceWei": "107624114",
+      "actualGasPriceWei": "107624114",
+      "gasPriceEqualsPriorityPlus2xLatestBase": true,
+      "note": "If true, eth_gasPrice already includes 2x the latest base fee plus priority; using it as maxFee leaves no headroom for base-fee growth."
+    },
+    "recommendedByQmsRule": {
+      "maxPriorityFeePerGasWei": "107624098",
+      "maxFeePerGasWei": "107624114",
+      "maxFeePerGasGwei": "0.107624114",
+      "note": "maxFeePerGas = 2 * predicted next-block base fee + priority fee, per QMS docs."
+    },
+    "feeHistory": {
+      "oldestBlock": 241767,
+      "baseFeePerGasGwei": [
+        "0.000000008",
+        "0.000000008",
+        "0.000000008",
+        "0.000000008",
+        "0.000000008",
+        "0.000000008"
+      ],
+      "gasUsedRatio": [
+        0.00618275,
+        0.021264166666666667,
+        0.07113202777777777,
+        0.41720786111111113,
+        0.01184036111111111
+      ],
+      "rewardPercentiles": [
+        25,
+        50,
+        75
+      ],
+      "rewardsGwei": [
+        [
+          "0.107624098",
+          "0.107624098",
+          "0.107624106"
+        ],
+        [
+          "0.107624098",
+          "0.139911341",
+          "0.139911341"
+        ],
+        [
+          "0.107624098",
+          "0.139911341",
+          "0.139911341"
+        ],
+        [
+          "0.107624098",
+          "0.113960579",
+          "0.139911341"
+        ],
+        [
+          "0.000000001",
+          "0.107624098",
+          "0.107624098"
+        ]
+      ]
+    }
+  },
+  "gasEstimates": {
+    "senderUsed": "0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b",
+    "senderSource": "from transaction in block 241771",
+    "cases": [
+      {
+        "name": "zero-address self transfer, value 0",
+        "tx": {
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0x0000000000000000000000000000000000000000",
+          "value": "0x0"
+        },
+        "ok": true,
+        "gas": 21000,
+        "gasWith20PctBuffer": 25200,
+        "error": null
+      },
+      {
+        "name": "zero-address transfer to dead address, value 1 wei",
+        "tx": {
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0x000000000000000000000000000000000000dEaD",
+          "value": "0x1"
+        },
+        "ok": true,
+        "gas": 21000,
+        "gasWith20PctBuffer": 25200,
+        "error": null
+      },
+      {
+        "name": "funded sender 0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b simple transfer, value 0",
+        "tx": {
+          "from": "0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b",
+          "to": "0x000000000000000000000000000000000000dEaD",
+          "value": "0x0"
+        },
+        "ok": true,
+        "gas": 21000,
+        "gasWith20PctBuffer": 25200,
+        "error": null
+      },
+      {
+        "name": "funded sender 0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b simple transfer, value 1 wei",
+        "tx": {
+          "from": "0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b",
+          "to": "0x000000000000000000000000000000000000dEaD",
+          "value": "0x1"
+        },
+        "ok": true,
+        "gas": 21000,
+        "gasWith20PctBuffer": 25200,
+        "error": null
+      },
+      {
+        "name": "funded sender 0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b self transfer, value 1 wei",
+        "tx": {
+          "from": "0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b",
+          "to": "0xa7be5e86d55509a4b80c8ae815dedf7ebc302e5b",
+          "value": "0x1"
+        },
+        "ok": true,
+        "gas": 21000,
+        "gasWith20PctBuffer": 25200,
+        "error": null
+      }
+    ],
+    "estimateGasForSimpleTransfer": 21000,
+    "note": "eth_estimateGas is state-dependent. The wallet applies ceil(estimate * 1.20) for all transfers/calls."
+  },
+  "predeploys": {
+    "Multicall3": {
+      "address": "0xcA11bde05977b3631167028862bE2a173976CA11",
+      "codeLengthLatest": 3808,
+      "codeLengthAtGenesis": 3808,
+      "genesisError": null,
+      "codeHashLatest": "0xd5c15df687b16f2ff992fc8d767b4216323184a2bbc6ee2f9c398c318e770891",
+      "balanceWei": "0"
+    },
+    "Create2Deployer": {
+      "address": "0x4e59b44847b379578588920cA78FbF26c0B4956C",
+      "codeLengthLatest": 69,
+      "codeLengthAtGenesis": 69,
+      "genesisError": null,
+      "codeHashLatest": "0x2fa86add0aed31f33a762c9d88e807c475bd51d0f52bd0955754b2608f7e4989",
+      "balanceWei": "0"
+    },
+    "Permit2": {
+      "address": "0x000000000022D473030F116dDEE9F6B43aC78BA3",
+      "codeLengthLatest": 9152,
+      "codeLengthAtGenesis": 9152,
+      "genesisError": null,
+      "codeHashLatest": "0xc67d1657868aa5146eaf24fb879fb1fdec3d2d493b3683a61c9c2f4fb2851131",
+      "balanceWei": "0"
+    }
+  },
+  "namespaces": {
+    "rpc_modules": {
+      "ok": false,
+      "error": {
+        "code": -32601,
+        "message": "method is not available",
+        "data": null
+      }
+    },
+    "debug_traceBlockByNumber": {
+      "ok": false,
+      "error": {
+        "code": 35,
+        "message": "method is not available on free plan",
+        "data": null
+      }
+    },
+    "debug_traceTransaction": {
+      "ok": false,
+      "error": {
+        "code": 35,
+        "message": "method is not available on free plan",
+        "data": null
+      }
+    },
+    "trace_block": {
+      "ok": false,
+      "error": {
+        "code": 35,
+        "message": "method is not available on free plan",
+        "data": null
+      }
+    },
+    "txpool_status": {
+      "ok": false,
+      "error": {
+        "code": 35,
+        "message": "method is not available on free plan",
+        "data": null
+      }
+    },
+    "admin_nodeInfo": {
+      "ok": false,
+      "error": {
+        "code": -32601,
+        "message": "method is not available",
+        "data": null
+      }
+    },
+    "eth_getProof": {
+      "ok": true,
+      "result": {
+        "address": "0x0000000000000000000000000000000000000000",
+        "balance": "0x1daf412ac68f8001",
+        "codeHash": "0xc5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470",
+        "nonce": "0x0",
+        "storageHash": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "accountProof": [
+          "0xf90211a034e81220f5b7a63a47ea792313c6550daf4c10a3255bed631ad5805e3a29226ba034d3c4fb6d0ed6808788808e55fd67c8aeefda71904f36a605c27fce9e9b3a2ca011bb3cd36ca5c648233ab6a3dbbad6058e5f9e3d8f4f5af8dfdd3a96fc22cb5ea0767e7f9f40954a4fcdc50d5cd421e738734b518c8dd0cfe8111932a9a6426ee5a03f9199fe170cd368048415555af4b9d3db9cbbb7335038f198b616f21951132ca003e8835d48f44a0dbe1cab5f71849436ab39f3e28c60e40d22a50eff7f50bab6a0b7a36fe2a656b15940b233d0e2bbdf803bed28ae362665dfd2f7aff301996cc2a077a89582f9cc5fe54e711ccb8d5cd8b67c333e388dbe62ffeae4c24b2f1da6aea06ecf64ab5529ebef5fbfcd4b5855f99bf8205485b5ebe515824a4a750a7a7677a04116b9a9028fa37d928d5f3047ff5564f2e567bc6dbc00a0f00e02a6dc5670c1a0720f9fad4e142d4db5a6704256044e4e497e58aad1406c4024b2f66f61e714d7a0a5b9573b446be0c1d9962dd2829c72e20662dfd9f0c4a56fde64d1f8eb43d303a0c5ae54903fe64e9da3ba857861a40230966eb0e8e97f728930bf6a14d6ba2b1fa0cfea73ff23ae2aaff102b8468571934c9bd173856950493a2820627acc88e9c5a0d275419d6d535b8dd50b609716f3cf10d17f095614bbf7ab7b2a3bd02f675d09a067eca70a03ff18e74be3220862f46c3c2a830beba7b15effc728ec7fadf6dc3080",
+          "0xf90211a049b0a6452ab2d24f538dcb693624ec576bb3004c42eecc690658700d866ac025a0062d0d3db4c79bb65b9eb81899ddb9922e1ca25c1d4b35961e579093c1b6ebafa06b4377cac36f30ce48a539dbc33ad9c87325d807cef95c39181002774b72886ca0c1c6357dc37cad35b2c2da2ec2b475d714aef2287deff54d42063c1f0737c5a0a09d6239fe084ff3af8388b37df7636ea5e23b830ed47766600d16e0d8b11c7315a08912f5c3534ab8ac582c282cc64cac45abe7ce9b1ffe77e13485dc4b06741842a0daf76c02ac23879a4309faf472885dfa102f3801776ea247b1cb5d604b51a798a067f777cceeae6ee4c3730b2ecb67ca25ab83a402c2da0e59aa095dda4d47d0faa0d7322c7f8ef5369f72a03f583495946db4328de14ce134305661e66f61e687a2a09b1fd2d2a51f40c5df5a5b3a84971054a78a8702d8000762116e27fcff680559a05d1db44c46a350530e800c7d0bca6ef9af9849313092e0a5e074ea34c26114fba0bb4a444c0d32b8b9a5cf8ddfbe3033b97990695a852de7c86d0b4885f0110222a0041ba67304566d83ff52b10ecff7b2e020812066811388f6f36515c15a3b295fa0926d7b7efa68904ae05c42232d2a17575acf6dde3c60536c292afdff6bcc2500a090edb00e049f50ec6c7817dffadd0c1147c94639406aedb7f2886b6ea75bbc2ba0ba35c416fe24bc64daef1c897e5fe8855a92f53a254627beb5fb7af79c6e500780",
+          "0xf90211a03a713820f0347dccf14486012346a0b3b474de66c904d86af22bfb4e97c8c625a0e26054361e5124936ac1fdb7c05ff7e101cbf6b14a1b65bbc3b669eab8cfe96ea0e59cd6f6e62042f1a2dc936af2a28be9306de49877a22e2bb54aaecf097c4a0ca0a1fa6640c66860d6d68d0898c34917bd9734bfb141fdf307a12e60531e74b94ea0d1f63e0daefbf4c1dcc22d3e0b8f432186d8dd23c8424f795e6c43c72f8fa823a039a1d0d19ef7691cb092ee023a47321b022c6b1c71c54da0a63a391ab72d7aeca0e8e2007ab8ebbc1a9e001eabd70c4d623fcdc1417965a28abee1bffefd8396dca0806da7b1533bfa6884e0f04883c6bb106e5bc689b95c5561ecda83be1bb880c1a080787312657927ee61dc58ddb2082874a8921f98ffb83d360ce15536a255dabaa0d68d88e2893efa97cf77f52ed9c76638d9ede9d97bbbbf7fe6e25ea2649d087da0ad43cc125b1f9d67e321fbd8e359b6069cdf0fdfc4d25c42872c6118a6f315bea0a59f10fba89d486932732aa742fdc2a4bb146349606a156b2f1c50eb45d0c45da0e7e1f4a5b35fa539086b5914788d13f9639acff1f625dbaf6b081068e596ffd9a0b421bac5fa3f26f306c0b21bc38b3569f3de1a82389339c27e56c7cd8ca00774a097ac398b802cb5666829aee84f376ae10fb12e5cfdded9d64f66ee91f70b6997a04dab7df4c6cf5ace24cda531a742695e2bd05b51b8e95fba9894275a5fc5deae80",
+          "0xf90211a08bb5f1e14ce0896320c5975a85ed8da88c419dc40675d7e72a752ec0e446a57aa0c43ae1db703cdf02901d14217c342194e904843f2a64ea2986eb40948b38ad17a0985a3a135694a86b47710b0787ec28f8c3cb96eb5543104a377219b55377cd58a0a41ac9db2c8064c4946fc190825c0e68cfa02619769677b67755552131a9dda3a0c47dee264740eed2dc63628932286d2180e8d29a5eb8c942924986fc1a6495e9a0ef91c964f43e534d795e8947c7524cc841fe90901c7bc360231ba051b2c5e67ca0dd914fd67d3234df45f5fa2863ee6daffa45651bada412acacaf82bd9f23accca06e77f1062a2d2ee78f9a1c4d9babc028e1b791830296e43eecaccc6087aaa48ca0be5084c5c43c24e3c624cfb9a53d95e0141d11c2f343e048447cde8b3ce5d94ca024bc70e351e5c8217d7e6f4bc53c5017043ac631f619bae4e69371aaea794465a079216e22ca5bdba5c10bae764305ecb55aec7effa53fb9c4cf25e6edd4c6eb8da02f9dd3b11962d9d487983e18fe4f34860240279a12291a061d0ad76dfae5192da0cc3bbb5197361258d55b14dfa34974271bdea035c67129b9d6c15c91e00c1f08a0a20c4cab73e16aa5cbbac763109feb674d92b76323de67de243e9e9af028ea07a05a6b3531270674eb414cdaba3c5af7ba59b732317e07a0fbec50ba1f5f420954a0ad787645f9af3dc076d97dac6afe418e619cdb11f2d92b47b7ef8b37bbc083ce80",
+          "0xf8d18080a094ae043a0a52378c59d61b7bd692ea3cfbd6a3ce80ea9611b6c4320ffe55c778a0d71f0f7d0fba7f261d672278280ab98d6188d077c2bb17a36f13e2f8c806526f8080a01870d4fcc7847958e984993db335c6f56d3767fec4ccbe2649ca4c0831fd2d6280a0cc585cfb3d91d031b52fe5b805bd2198f4e75b7c9676b429564824beff37e34b808080a07a56ae39300c1590d6e0029ec1a5349b9de9f6e1713edda4dd3a77a19e65209d80a0b1a7d5559a8ba22ca05c7349ca68977201c8cd2f780ea554a4e05e569d5a4f898080",
+          "0xf851808080808080a05d7aa0bcd30d0fcc5b723b13b3db173bb9fe18646232731162992f43a842e069a0d00439da76f815739c234edca7e9f65ee8d31b16b04c69dc300095f96d66a264808080808080808080",
+          "0xf86f9e20b7ae81a58eb98d9c78de4a1fd7fd9535fc953ed2be602daaa41767312ab84ef84c80881daf412ac68f8001a056e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421a0c5d2460186f7233c927e7db2dcc703c0e500b653ca82273b7bfad8045d85a470"
+        ],
+        "storageProof": []
+      }
+    }
+  },
+  "txTypes": {
+    "sampledBlocks": 48,
+    "counts": {
+      "0": 1539,
+      "2": 1478
+    },
+    "examples": {
+      "0": {
+        "hash": "0x8014eca88d0104439c43de6c85fde4e1cd86b0142a595f2ce5d47cce5b7f4f44",
+        "blockNumber": 241721,
+        "from": "0x05ed39aa9057b1cb4a5b529e3b3e4efae10a5023",
+        "to": "0x59ca63b6c1e0b42377edb27d93aa9c1a211f1cb1",
+        "typeHex": "0x0",
+        "authorizationList": null
+      },
+      "2": {
+        "hash": "0xb3c9eaf84e726608ada1ece694698a9bc7247212035a35299c34405d2eab170e",
+        "blockNumber": 241721,
+        "from": "0xa172ad74eb396b29a85a29ae39fd571cc46f314c",
+        "to": "0x9aa510295ac664a3d5a3182a3efe959de2b12c34",
+        "typeHex": "0x2",
+        "authorizationList": null
+      }
+    },
+    "note": "Observed types prove what was included in sampled blocks; raw probes below test RPC validation independently."
+  },
+  "rawTypeProbes": {
+    "probeAddress": "0x8c399C4b21Ea3F77AFEEb948CD5924f465203Fd3",
+    "probeAddressBalanceWei": "0",
+    "notes": [],
+    "type3": {
+      "sent": true,
+      "rawLengthBytes": 151,
+      "locallyDecodesAs": "eip4844",
+      "accepted": false,
+      "result": null,
+      "error": {
+        "code": -32602,
+        "message": "failed to decode signed transaction",
+        "data": null
+      },
+      "note": "QMS docs say type-3 is rejected with -32003; this live RPC rejected a locally valid EIP-4844 transaction earlier, at decode time, with -32602. Either way it is not accepted; the wallet must never construct type 3."
+    },
+    "type4": {
+      "sent": true,
+      "rawLengthBytes": 208,
+      "accepted": false,
+      "result": null,
+      "error": {
+        "code": -32003,
+        "message": "insufficient funds for gas * price + value: have 0 want 200000000000000",
+        "data": null
+      },
+      "note": "Unfunded ephemeral sender: a supported type normally fails with insufficient funds; an unsupported type fails with -32003 before balance checks."
+    },
+    "type2Control": {
+      "sent": true,
+      "accepted": false,
+      "result": null,
+      "error": {
+        "code": -32003,
+        "message": "insufficient funds for gas * price + value: have 0 want 200000000000000",
+        "data": null
+      }
+    }
+  },
+  "explorerApi": {
+    "stats": {
+      "status": 200,
+      "data": {
+        "average_block_time": 10172,
+        "coin_image": null,
+        "coin_price": null,
+        "coin_price_change_percentage": null,
+        "finalized_block_number": 241769,
+        "gas_price_updated_at": "2026-12-28T13:50:25.510404Z",
+        "gas_prices": {
+          "slow": 0.09,
+          "average": 0.11,
+          "fast": 0.14
+        },
+        "gas_prices_update_in": 9322,
+        "gas_used_today": "34669641901",
+        "market_cap": "0",
+        "network_utilization_percentage": 17.030316166666665,
+        "secondary_coin_image": null,
+        "secondary_coin_price": null,
+        "static_gas_price": null,
+        "total_addresses": "906771",
+        "total_blocks": "241763",
+        "total_transactions": "8711274",
+        "transactions_today": "354216",
+        "tvl": null
+      }
+    },
+    "withdrawalsList": {
+      "status": 200,
+      "count": 50,
+      "firstItem": {
+        "amount": "4930659531000000000",
+        "block_number": 241771,
+        "index": 435882,
+        "receiver": {
+          "ens_domain_name": null,
+          "hash": "0x0000000000000000000000000000000000000102",
+          "implementations": [],
+          "is_contract": false,
+          "is_scam": false,
+          "is_verified": false,
+          "metadata": null,
+          "name": null,
+          "private_tags": [],
+          "proxy_type": null,
+          "public_tags": [],
+          "reputation": "ok",
+          "watchlist_names": []
+        },
+        "timestamp": "2026-12-28T13:50:18.000000Z",
+        "validator_index": 0
+      },
+      "keys": [
+        "items",
+        "next_page_params"
+      ]
+    },
+    "recentProbe": {
+      "txHash": "0xb3c9eaf84e726608ada1ece694698a9bc7247212035a35299c34405d2eab170e",
+      "txFrom": "0xa172ad74eb396b29a85a29ae39fd571cc46f314c",
+      "txTo": "0x9aa510295ac664a3d5a3182a3efe959de2b12c34",
+      "withdrawalAddress": "0x0000000000000000000000000000000000000103"
+    },
+    "transactionByHash": {
+      "status": 200,
+      "resultKeys": [
+        "hash",
+        "method",
+        "value",
+        "max_fee_per_gas",
+        "historic_exchange_rate",
+        "created_contract",
+        "decoded_input",
+        "gas_price",
+        "gas_used",
+        "position",
+        "transaction_types",
+        "status",
+        "raw_input",
+        "block_number",
+        "has_error_in_internal_transactions",
+        "exchange_rate",
+        "result",
+        "type",
+        "confirmations",
+        "nonce",
+        "fhe_operations_count",
+        "timestamp",
+        "revert_reason",
+        "base_fee_per_gas",
+        "transaction_tag",
+        "is_pending_update",
+        "token_transfers",
+        "confirmation_duration",
+        "fee",
+        "authorization_list",
+        "gas_limit",
+        "finality",
+        "from",
+        "max_priority_fee_per_gas",
+        "transaction_burnt_fee",
+        "priority_fee",
+        "token_transfers_overflow",
+        "to"
+      ],
+      "hash": "0xb3c9eaf84e726608ada1ece694698a9bc7247212035a35299c34405d2eab170e",
+      "statusField": "ok",
+      "blockNumber": 241721,
+      "rawError": null
+    },
+    "addressTransactions": {
+      "address": "0xa172ad74eb396b29a85a29ae39fd571cc46f314c",
+      "status": 200,
+      "count": 50,
+      "keys": [
+        "items",
+        "next_page_params"
+      ],
+      "firstItemKeys": [
+        "hash",
+        "method",
+        "value",
+        "max_fee_per_gas",
+        "historic_exchange_rate",
+        "created_contract",
+        "decoded_input",
+        "gas_price",
+        "gas_used",
+        "position",
+        "transaction_types",
+        "status",
+        "raw_input",
+        "block_number",
+        "has_error_in_internal_transactions",
+        "exchange_rate",
+        "result",
+        "type",
+        "confirmations",
+        "nonce",
+        "fhe_operations_count",
+        "timestamp",
+        "revert_reason",
+        "base_fee_per_gas",
+        "transaction_tag",
+        "is_pending_update",
+        "token_transfers",
+        "confirmation_duration",
+        "fee",
+        "authorization_list",
+        "gas_limit",
+        "finality",
+        "from",
+        "max_priority_fee_per_gas",
+        "transaction_burnt_fee",
+        "priority_fee",
+        "token_transfers_overflow",
+        "to"
+      ],
+      "nextPageParams": {
+        "index": 0,
+        "value": "0",
+        "hash": "0x92452b03c1bf57d18fedb5ecc82ac4ee5d6847d42aa02ef310946e51aa03596b",
+        "inserted_at": "2026-12-19T04:11:08.149112Z",
+        "block_number": 163573,
+        "fee": "30340000212380"
+      }
+    },
+    "addressInfo": {
+      "address": "0xa172ad74eb396b29a85a29ae39fd571cc46f314c",
+      "status": 200,
+      "keys": [
+        "block_number_balance_updated_at",
+        "coin_balance",
+        "creation_status",
+        "creation_transaction_hash",
+        "creator_address_hash",
+        "ens_domain_name",
+        "exchange_rate",
+        "has_beacon_chain_withdrawals",
+        "has_logs",
+        "has_token_transfers",
+        "has_tokens",
+        "has_validated_blocks",
+        "hash",
+        "implementations",
+        "is_contract",
+        "is_scam",
+        "is_verified",
+        "metadata",
+        "name",
+        "private_tags",
+        "proxy_type",
+        "public_tags",
+        "reputation",
+        "token",
+        "watchlist_address_id",
+        "watchlist_names"
+      ],
+      "coinBalance": "405252839385975495",
+      "hasCode": null,
+      "rawError": null
+    },
+    "addressWithdrawals": {
+      "address": "0x0000000000000000000000000000000000000103",
+      "status": 200,
+      "count": 50,
+      "keys": [
+        "items",
+        "next_page_params"
+      ],
+      "firstItem": {
+        "amount": "2465330407000000000",
+        "block_number": 241766,
+        "index": 435873,
+        "timestamp": "2026-12-28T13:49:52.000000Z",
+        "validator_index": 0
+      },
+      "rawError": null
+    },
+    "withdrawalRecipientAddressInfo": {
+      "address": "0x0000000000000000000000000000000000000103",
+      "status": 200,
+      "keys": [
+        "block_number_balance_updated_at",
+        "coin_balance",
+        "creation_status",
+        "creation_transaction_hash",
+        "creator_address_hash",
+        "ens_domain_name",
+        "exchange_rate",
+        "has_beacon_chain_withdrawals",
+        "has_logs",
+        "has_token_transfers",
+        "has_tokens",
+        "has_validated_blocks",
+        "hash",
+        "implementations",
+        "is_contract",
+        "is_scam",
+        "is_verified",
+        "metadata",
+        "name",
+        "private_tags",
+        "proxy_type",
+        "public_tags",
+        "reputation",
+        "token",
+        "watchlist_address_id",
+        "watchlist_names"
+      ],
+      "rawError": null
+    },
+    "verifyViaStandardInputGet": {
+      "status": 404,
+      "bodyPreview": "Page not found"
+    }
+  },
+  "errors": [],
+  "precompiles": {
+    "ecrecover": {
+      "address": "0x0000000000000000000000000000000000000001",
+      "expected": "0x0e78446313c2aBbD4d2eBC518b31E8DA8d44D6f4",
+      "recovered": "0x0e78446313c2abbd4d2ebc518b31e8da8d44d6f4",
+      "ok": true,
+      "output": "0x0000000000000000000000000e78446313c2abbd4d2ebc518b31e8da8d44d6f4",
+      "outputBytes": 32
+    },
+    "sha256": {
+      "address": "0x02",
+      "ok": true,
+      "output": "0xba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "outputBytes": 32,
+      "expected": "0xba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+    },
+    "ripemd160": {
+      "address": "0x03",
+      "ok": true,
+      "output": "0x0000000000000000000000008eb208f7e05d987a9b044a8e98c6b087f15a0bfc",
+      "outputBytes": 32,
+      "expected": "0x0000000000000000000000008eb208f7e05d987a9b044a8e98c6b087f15a0bfc"
+    },
+    "identity": {
+      "address": "0x04",
+      "ok": true,
+      "output": "0x616263",
+      "outputBytes": 3,
+      "expected": "0x616263"
+    },
+    "modexp": {
+      "address": "0x05",
+      "ok": true,
+      "output": "0x05",
+      "outputBytes": 1,
+      "expected": "0x05"
+    },
+    "bn256Add": {
+      "address": "0x06",
+      "ok": true,
+      "output": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "outputBytes": 64
+    },
+    "bn256ScalarMul": {
+      "address": "0x07",
+      "ok": true,
+      "output": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "outputBytes": 64
+    },
+    "bn256Pairing": {
+      "address": "0x08",
+      "ok": true,
+      "output": "0x0000000000000000000000000000000000000000000000000000000000000001",
+      "outputBytes": 32
+    },
+    "blake2f": {
+      "address": "0x09",
+      "ok": true,
+      "output": "0x08c9bcf367e6096a3ba7ca8485ae67bb2bf894fe72f36e3cf1361d5f3af54fa5d182e6ad7f520e511f6c3e2b8c68059b9442be0454267ce079217e1319cde05b",
+      "outputBytes": 64,
+      "expected": "0x08c9bcf367e6096a3ba7ca8485ae67bb2bf894fe72f36e3cf1361d5f3af54fa5d182e6ad7f520e511f6c3e2b8c68059b9442be0454267ce079217e1319cde05b"
+    },
+    "kzgPointEvaluation": {
+      "address": "0x0a",
+      "probed": false,
+      "note": "Requires a valid KZG proof/setup vector; not needed for the passkey decision."
+    },
+    "blsMapFpToG1": {
+      "address": "0x0000000000000000000000000000000000000010",
+      "ok": true,
+      "output": "0x0000000000000000000000000000000011a9a0372b8f332d5c30de9ad14e50372a73fa4c45d5f2fa5097f2d6fb93bcac592f2e1711ac43db0519870c7d0ea41500000000000000000000000000000000092c0f994164a0719f51c24ba3788de240ff926b55f58c445116e8bc6a47cd63392fd4e8e22bdf9feaa96ee773222133",
+      "outputBytes": 128
+    },
+    "blsMapFp2ToG2": {
+      "address": "0x0000000000000000000000000000000000000011",
+      "ok": true,
+      "output": "0x00000000000000000000000000000000018320896ec9eef9d5e619848dc29ce266f413d02dd31d9b9d44ec0c79cd61f18b075ddba6d7bd20b7ff27a4b324bfce000000000000000000000000000000000a67d12118b5a35bb02d2e86b3ebfa7e23410db93de39fb06d7025fa95e96ffa428a7a27c3ae4dd4b40bd251ac658892000000000000000000000000000000000260e03644d1a2c321256b3246bad2b895cad13890cbe6f85df55106a0d334604fb143c7a042d878006271865bc359410000000000000000000000000000000004c69777a43f0bda07679d5805e63f18cf4e0e7c6112ac7f70266d199b4f76ae27c6269a3ceebdae30806e9a76aadf5c",
+      "outputBytes": 256
+    },
+    "blsG1Add": {
+      "address": "0x000000000000000000000000000000000000000b",
+      "ok": true,
+      "output": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "outputBytes": 128,
+      "expected": "0x0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "blsG1Msm": {
+      "address": "0x000000000000000000000000000000000000000c",
+      "ok": true,
+      "output": "0x0000000000000000000000000000000011a9a0372b8f332d5c30de9ad14e50372a73fa4c45d5f2fa5097f2d6fb93bcac592f2e1711ac43db0519870c7d0ea41500000000000000000000000000000000092c0f994164a0719f51c24ba3788de240ff926b55f58c445116e8bc6a47cd63392fd4e8e22bdf9feaa96ee773222133",
+      "outputBytes": 128,
+      "expected": "0x0000000000000000000000000000000011a9a0372b8f332d5c30de9ad14e50372a73fa4c45d5f2fa5097f2d6fb93bcac592f2e1711ac43db0519870c7d0ea41500000000000000000000000000000000092c0f994164a0719f51c24ba3788de240ff926b55f58c445116e8bc6a47cd63392fd4e8e22bdf9feaa96ee773222133"
+    },
+    "blsG2Add": {
+      "address": "0x000000000000000000000000000000000000000d",
+      "ok": true,
+      "output": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "outputBytes": 256,
+      "expected": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "blsG2Msm": {
+      "address": "0x000000000000000000000000000000000000000e",
+      "ok": true,
+      "output": "0x00000000000000000000000000000000018320896ec9eef9d5e619848dc29ce266f413d02dd31d9b9d44ec0c79cd61f18b075ddba6d7bd20b7ff27a4b324bfce000000000000000000000000000000000a67d12118b5a35bb02d2e86b3ebfa7e23410db93de39fb06d7025fa95e96ffa428a7a27c3ae4dd4b40bd251ac658892000000000000000000000000000000000260e03644d1a2c321256b3246bad2b895cad13890cbe6f85df55106a0d334604fb143c7a042d878006271865bc359410000000000000000000000000000000004c69777a43f0bda07679d5805e63f18cf4e0e7c6112ac7f70266d199b4f76ae27c6269a3ceebdae30806e9a76aadf5c",
+      "outputBytes": 256,
+      "expected": "0x00000000000000000000000000000000018320896ec9eef9d5e619848dc29ce266f413d02dd31d9b9d44ec0c79cd61f18b075ddba6d7bd20b7ff27a4b324bfce000000000000000000000000000000000a67d12118b5a35bb02d2e86b3ebfa7e23410db93de39fb06d7025fa95e96ffa428a7a27c3ae4dd4b40bd251ac658892000000000000000000000000000000000260e03644d1a2c321256b3246bad2b895cad13890cbe6f85df55106a0d334604fb143c7a042d878006271865bc359410000000000000000000000000000000004c69777a43f0bda07679d5805e63f18cf4e0e7c6112ac7f70266d199b4f76ae27c6269a3ceebdae30806e9a76aadf5c"
+    },
+    "blsPairing": {
+      "address": "0x000000000000000000000000000000000000000f",
+      "ok": true,
+      "output": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "outputBytes": 32,
+      "expected": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "p256": {
+      "address": "0x0000000000000000000000000000000000000100",
+      "inputEncoding": "160 bytes: hash(32) || r(32) || s(32) || x(32) || y(32), EIP-7951 / RIP-7212 layout",
+      "validSignature": {
+        "ok": true,
+        "output": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "outputBytes": 32
+      },
+      "tamperedDigest": {
+        "ok": true,
+        "output": "0x",
+        "outputBytes": 0,
+        "note": "EIP-7951: valid signature returns 32-byte 1; invalid signature or invalid input returns empty (0x). An absent precompile also returns 0x, so the valid-signature test is what proves presence."
+      },
+      "verdict": "present-and-verifying"
+    }
+  }
+}

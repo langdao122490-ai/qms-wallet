@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-12-29T08:30:54.029Z",
+  "dist": "dist",
+  "ok": true,
+  "checks": [
+    {
+      "name": "minimal permissions",
+      "pass": true,
+      "detail": "alarms, clipboardWrite, storage"
+    },
+    {
+      "name": "no tabs/webRequest/<all_urls> permissions",
+      "pass": true,
+      "detail": "https://api.etherscan.io/*, https://ethereum-sepolia-rpc.publicnode.com/*, https://rpc.testnet.qms.finance/*, https://testnet.qmsscan.io/*"
+    },
+    {
+      "name": "host permissions are configured HTTPS origins only",
+      "pass": true,
+      "detail": "https://api.etherscan.io/*, https://ethereum-sepolia-rpc.publicnode.com/*, https://rpc.testnet.qms.finance/*, https://testnet.qmsscan.io/*"
+    },
+    {
+      "name": "QMS RPC host permission present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "optional host permissions are scoped for custom RPC (no <all_urls>)",
+      "pass": true,
+      "detail": "https://*/*, http://localhost/*, http://127.0.0.1/*"
+    },
+    {
+      "name": "content scripts limited to http/https pages",
+      "pass": true,
+      "detail": "provider injection requires site access; no file:// or <all_urls>"
+    },
+    {
+      "name": "extension CSP is self-only",
+      "pass": true,
+      "detail": "script-src 'self'; object-src 'self'; base-uri 'none'; frame-ancestors 'none'"
+    },
+    {
+      "name": "no remote code / eval patterns in runtime bundles",
+      "pass": true,
+      "detail": "scanned approval.js, background.js, content.js, inject.js, popup.js"
+    },
+    {
+      "name": "HTML has no inline/remote scripts or inline handlers",
+      "pass": true,
+      "detail": "approval.html, popup.html"
+    },
+    {
+      "name": "no test mnemonic / test private key / secret paths in build output",
+      "pass": true,
+      "detail": "clean"
+    },
+    {
+      "name": "no high-risk permissions",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "note": "This is a static sanity audit, not a security guarantee or a Chrome Web Store review."
+}

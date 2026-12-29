@@ -1,0 +1,86 @@
+{
+  "startedAt": "2026-12-28T16:15:53.754Z",
+  "network": "QMS Testnet",
+  "chainId": 19480,
+  "contracts": {
+    "EntryPoint": {
+      "address": "0xc775bb5927f29d06e61384dfb26f7d88e06703a4",
+      "artifact": "@account-abstraction/contracts@0.8.0/artifacts/EntryPoint.json",
+      "canonical": false,
+      "note": "Official v0.8 bytecode deployed to QMS Testnet; not the canonical CREATE2 address."
+    },
+    "ECDSAVerifier": {
+      "address": "0x03e090d575f8e4d38395581373c82d912c9aedbd"
+    },
+    "PasskeyVerifier": {
+      "address": "0x4640f3945f430adf6c09e37fb176ecb0cd1e42f6",
+      "precompile": "0x0000000000000000000000000000000000000100 (EIP-7951 P-256)"
+    },
+    "SmartAccountImplementation": {
+      "address": "0x0ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+      "note": "Deployed SmartAccount code used as the EIP-7702 delegation target; entryPoint immutable."
+    },
+    "SmartAccountFactory": {
+      "address": "0x4f242bdec1c98ab12aa2a3580914baa1cb7a243d",
+      "implementation": "0x0ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+      "note": "CREATE2 factory embeds SmartAccount creation code; entryPoint immutable per factory."
+    },
+    "QmsPaymaster": {
+      "address": "0xf65f20c67c64b63a06c72f942d3cde393bb0d2ca",
+      "owner": "0xC9C35C7bE2559C085640Bb21f5BB60e87cF4750D",
+      "allowedVerifiers": [
+        "0x03e090d575f8e4d38395581373c82d912c9aedbd",
+        "0x4640f3945f430adf6c09e37fb176ecb0cd1e42f6"
+      ],
+      "maxCostPerOpWei": "50000000000000000",
+      "entryPointDepositWei": "1000000000000000000"
+    }
+  },
+  "operator": "0xC9C35C7bE2559C085640Bb21f5BB60e87cF4750D",
+  "passkeyAccount": {
+    "account": "0x0CE844f767E71Df120A13fCAb7A772eB2293eC36",
+    "verifier": "0x4640f3945f430adf6c09e37fb176ecb0cd1e42f6",
+    "verifierData": "0xbce7255b0a98c1664c3c55f667d1f76ffcec76dfa506545f13cc85dc4a44c2076bce6e41c150a10243303fb20a6c3314b4ac109f3c479340057d9100814faa5d",
+    "credentialRpId": "wallet.qms.test",
+    "recipient": "0xF15616B4d97e6296681cb7366d12BFC8e42fa45A",
+    "fundingTx": "0x77c58820e2d359bc9aa7a60e6ed17b7f5e506ab8da582f46271977c08759c653",
+    "userOpHash": "0x0be62f85244c916a6f0b1dd642baaf083ea8ad3d8022c134e97eee82b0e5ca0f",
+    "userOpTx": "0x8bd85aa2ba589e94f87b6d6c2b20bb3b17dec35bfa5c89c011e8a00e417007aa",
+    "block": 242686,
+    "finalizedBlock": 242686,
+    "success": true,
+    "accountBalanceAfterWei": "0",
+    "recipientBalanceWei": "10000000000000000",
+    "paymasterDepositBeforeWei": "999877163981126985",
+    "paymasterDepositAfterWei": "999774508665806625",
+    "paymasterPaidWei": "102655315320360",
+    "accountCodeBytes": 2847
+  },
+  "eip7702Account": {
+    "address": "0x72fF90A70C85607f0607b69b0AE8732aE760F2D8",
+    "verifier": "0x03e090d575f8e4d38395581373c82d912c9aedbd",
+    "owner": "0x72fF90A70C85607f0607b69b0AE8732aE760F2D8",
+    "implementation": "0x0ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+    "fundingTx": "0xcf331842880b96be7ec9b55116e86ab18daa88129dd42fff63ac1722386acf8e",
+    "upgradeTx": "0x6e58dd0a09ef1aa64d84fa955e85dead3145355993c33629ce77200fce71ae90",
+    "upgradeBlock": 242690,
+    "upgradeFinalizedBlock": 242690,
+    "codeAfterUpgrade": "0xef01000ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+    "initializeCalldata": "0xd1f5789400000000000000000000000003e090d575f8e4d38395581373c82d912c9aedbd0000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000002000000000000000000000000072ff90a70c85607f0607b69b0ae8732ae760f2d8",
+    "recipient": "0xf46dC2B0D1a6991149546395E19A76cd7dfb32f1",
+    "userOpHash": "0xe31904808bfddb3e7672f8abd4b3ea7cb65a8a1f60a11596599933c513c8dca7",
+    "userOpTx": "0x0ff382203ab78758ce1e121a6821f4e5a97ae3a1b9c95aff2f9012c9c915e6a1",
+    "block": 242694,
+    "finalizedBlock": 242695,
+    "success": true,
+    "ownerBalanceAfterWei": "29986619417897665",
+    "upgradeTxFeeWei": "13380582102335",
+    "ownerBalanceExpectedWei": "29986619417897665",
+    "recipientBalanceWei": "20000000000000000",
+    "note": "UserOp transfer gas was sponsored by QmsPaymaster; owner only paid gas for the one-time 7702 upgrade transaction and transferred 0.02 QMS."
+  },
+  "ok": true,
+  "finishedAt": "2026-12-28T16:19:12.940Z",
+  "operatorBalanceBefore": "7.26886885386708962",
+  "operatorBalanceAfter": "7.20886433365467962"
+}

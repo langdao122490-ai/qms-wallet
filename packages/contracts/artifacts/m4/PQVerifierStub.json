@@ -1,0 +1,85 @@
+{
+  "contractName": "PQVerifierStub",
+  "sourceName": "m4/PQVerifierStub.sol",
+  "compilerVersion": "0.8.39+commit.ce47f2c8.Emscripten.clang",
+  "abi": [
+    {
+      "inputs": [],
+      "name": "PQ_NOT_CONFIGURED",
+      "type": "error"
+    },
+    {
+      "inputs": [],
+      "name": "schemeId",
+      "outputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        }
+      ],
+      "stateMutability": "pure",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes",
+          "name": "",
+          "type": "bytes"
+        },
+        {
+          "internalType": "bytes",
+          "name": "",
+          "type": "bytes"
+        }
+      ],
+      "name": "validate",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "pure",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {
+          "internalType": "bytes32",
+          "name": "",
+          "type": "bytes32"
+        },
+        {
+          "internalType": "bytes",
+          "name": "",
+          "type": "bytes"
+        },
+        {
+          "internalType": "bytes",
+          "name": "",
+          "type": "bytes"
+        }
+      ],
+      "name": "verify",
+      "outputs": [
+        {
+          "internalType": "bool",
+          "name": "",
+          "type": "bool"
+        }
+      ],
+      "stateMutability": "pure",
+      "type": "function"
+    }
+  ],
+  "bytecode": "0x6080604052348015600e575f5ffd5b5061019d8061001c5f395ff3fe608060405234801561000f575f5ffd5b506004361061003f575f3560e01c806342df20fb146100435780635bf48e3a1461005e578063fb59f16514610081575b5f5ffd5b61004b61008f565b6040519081526020015b60405180910390f35b61007161006c3660046100ee565b61008f565b6040519015158152602001610055565b61004b61006c3660046100ee565b5f6040516307bfd7a360e31b815260040160405180910390fd5b5f5f83601f8401126100b9575f5ffd5b50813567ffffffffffffffff8111156100d0575f5ffd5b6020830191508360208285010111156100e7575f5ffd5b9250929050565b5f5f5f5f5f60608688031215610102575f5ffd5b85359450602086013567ffffffffffffffff81111561011f575f5ffd5b61012b888289016100a9565b909550935050604086013567ffffffffffffffff81111561014a575f5ffd5b610156888289016100a9565b96999598509396509294939250505056fea264697066735822122033da0e1eee6254475ef8b6b09c04d85e149baa4ffbc095927034ecf3d2dddc5b64736f6c63430008270033",
+  "deployedBytecode": "0x608060405234801561000f575f5ffd5b506004361061003f575f3560e01c806342df20fb146100435780635bf48e3a1461005e578063fb59f16514610081575b5f5ffd5b61004b61008f565b6040519081526020015b60405180910390f35b61007161006c3660046100ee565b61008f565b6040519015158152602001610055565b61004b61006c3660046100ee565b5f6040516307bfd7a360e31b815260040160405180910390fd5b5f5f83601f8401126100b9575f5ffd5b50813567ffffffffffffffff8111156100d0575f5ffd5b6020830191508360208285010111156100e7575f5ffd5b9250929050565b5f5f5f5f5f60608688031215610102575f5ffd5b85359450602086013567ffffffffffffffff81111561011f575f5ffd5b61012b888289016100a9565b909550935050604086013567ffffffffffffffff81111561014a575f5ffd5b610156888289016100a9565b96999598509396509294939250505056fea264697066735822122033da0e1eee6254475ef8b6b09c04d85e149baa4ffbc095927034ecf3d2dddc5b64736f6c63430008270033"
+}

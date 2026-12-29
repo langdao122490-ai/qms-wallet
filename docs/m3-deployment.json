@@ -1,0 +1,141 @@
+{
+  "network": "QMS Testnet",
+  "chainId": 19480,
+  "entryPointVersion": "ERC-4337 v0.8",
+  "deployer": "0xC9C35C7bE2559C085640Bb21f5BB60e87cF4750D",
+  "contracts": {
+    "EntryPoint": {
+      "address": "0xc775bb5927f29d06e61384dfb26f7d88e06703a4",
+      "artifact": "@account-abstraction/contracts@0.8.0/artifacts/EntryPoint.json",
+      "canonical": false,
+      "note": "Official v0.8 bytecode deployed to QMS Testnet; not the canonical CREATE2 address."
+    },
+    "ECDSAVerifier": {
+      "address": "0x03e090d575f8e4d38395581373c82d912c9aedbd"
+    },
+    "PasskeyVerifier": {
+      "address": "0x4640f3945f430adf6c09e37fb176ecb0cd1e42f6",
+      "precompile": "0x0000000000000000000000000000000000000100 (EIP-7951 P-256)"
+    },
+    "SmartAccountImplementation": {
+      "address": "0x0ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+      "note": "Deployed SmartAccount code used as the EIP-7702 delegation target; entryPoint immutable."
+    },
+    "SmartAccountFactory": {
+      "address": "0x4f242bdec1c98ab12aa2a3580914baa1cb7a243d",
+      "implementation": "0x0ee8b8abfa9d155f62155ba5f959d92ca7d18009",
+      "note": "CREATE2 factory embeds SmartAccount creation code; entryPoint immutable per factory."
+    },
+    "QmsPaymaster": {
+      "address": "0xf65f20c67c64b63a06c72f942d3cde393bb0d2ca",
+      "owner": "0xC9C35C7bE2559C085640Bb21f5BB60e87cF4750D",
+      "allowedVerifiers": [
+        "0x03e090d575f8e4d38395581373c82d912c9aedbd",
+        "0x4640f3945f430adf6c09e37fb176ecb0cd1e42f6"
+      ],
+      "maxCostPerOpWei": "50000000000000000",
+      "entryPointDepositWei": "1000000000000000000"
+    }
+  },
+  "transactions": [
+    {
+      "label": "deploy:EntryPoint",
+      "hash": "0x56cf43345812d09a5f3b350761ccda3f57aa1c5675ed84be6858e29b849b0564",
+      "block": 242580,
+      "gasUsed": "5023985",
+      "contractAddress": "0xc775bb5927f29d06e61384dfb26f7d88e06703a4"
+    },
+    {
+      "label": "deploy:ECDSAVerifier",
+      "hash": "0xa51d215193f190dfbf18773a4b6986d55d11099a9b40922c379f9f32be4bd648",
+      "block": 242582,
+      "gasUsed": "217660",
+      "contractAddress": "0x03e090d575f8e4d38395581373c82d912c9aedbd"
+    },
+    {
+      "label": "deploy:PasskeyVerifier",
+      "hash": "0x9de1b98b5c14911bd0dde0d7e05c07332c393acb3be48c8943b8fc198c209f33",
+      "block": 242584,
+      "gasUsed": "753479",
+      "contractAddress": "0x335ddd47e86bce5f352c85d1f7cc17c8204bee5e"
+    },
+    {
+      "label": "deploy:SmartAccountFactory",
+      "hash": "0xce2949ab78f6238ce3856aad025558c847aee520d78d94436757a055d90d4bfd",
+      "block": 242586,
+      "gasUsed": "917208",
+      "contractAddress": "0x4f242bdec1c98ab12aa2a3580914baa1cb7a243d"
+    },
+    {
+      "label": "deploy:QmsPaymaster",
+      "hash": "0xa7633b2d251b8d459b2acae457b0c42b07005dc71d1eccf9bbf8fa81d8aa1b2d",
+      "block": 242587,
+      "gasUsed": "582943",
+      "contractAddress": "0xf65f20c67c64b63a06c72f942d3cde393bb0d2ca"
+    },
+    {
+      "label": "paymaster:allow:ecdsa",
+      "hash": "0x22f17a69bd81b0f63f8a9c58d22b4d040a8e81a2139c498dd17c129199e46405",
+      "block": 242589,
+      "gasUsed": "46317",
+      "contractAddress": null
+    },
+    {
+      "label": "paymaster:allow:passkey",
+      "hash": "0x1c445300df2cd376a78a6718f497d795af4411a43392291d99b38dcfcd5b89b0",
+      "block": 242590,
+      "gasUsed": "46317",
+      "contractAddress": null
+    },
+    {
+      "label": "paymaster:maxCost",
+      "hash": "0xeb4a501ba59eefeecfe3424f47974e83e3cf89d9753130fa2936cf7a19bbbc4b",
+      "block": 242591,
+      "gasUsed": "25902",
+      "contractAddress": null
+    },
+    {
+      "label": "paymaster:deposit",
+      "hash": "0x45e6d6afe193f52c2d904754721af4b5ce4765c83c0aa155ad5c86e839535a18",
+      "block": 242593,
+      "gasUsed": "45654",
+      "contractAddress": null
+    },
+    {
+      "label": "deploy:SmartAccountImplementation",
+      "hash": "0x91f8c6ccdcfaea97c1a61af626aab9fd14d860245287a5d263af2f970a05c6cc",
+      "block": 242596,
+      "gasUsed": "671249",
+      "contractAddress": "0x0ee8b8abfa9d155f62155ba5f959d92ca7d18009"
+    },
+    {
+      "label": "deploy:PasskeyVerifier",
+      "hash": "0xd134aed52fc5450f03ee6107f17d88efa82f0b7d8e179e4a092a6f4a1127a36e",
+      "block": 242623,
+      "gasUsed": "747818",
+      "contractAddress": "0xfa795b892897fedba12a1f85d8adfa27e09789f7"
+    },
+    {
+      "label": "paymaster:allow:passkey",
+      "hash": "0x7afa1d426619869105c6c3b7e2b73dc15e7b4ff08687187a7e72fa7008e9adbb",
+      "block": 242625,
+      "gasUsed": "46317",
+      "contractAddress": null
+    },
+    {
+      "label": "deploy:PasskeyVerifier",
+      "hash": "0xa290fa6e57e939fea699db38f1211d63ba144e6d9263692b08b477316af2536e",
+      "block": 242646,
+      "gasUsed": "748034",
+      "contractAddress": "0x4640f3945f430adf6c09e37fb176ecb0cd1e42f6"
+    },
+    {
+      "label": "paymaster:allow:passkey",
+      "hash": "0xa20d195c538f0ff2a69b862cdf254fa51d3d27e958a487d68f06cb8632fda48e",
+      "block": 242647,
+      "gasUsed": "46317",
+      "contractAddress": null
+    }
+  ],
+  "configuredAt": "2026-12-28T16:11:52.520Z"
+}

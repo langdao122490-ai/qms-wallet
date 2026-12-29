@@ -1,0 +1,137 @@
+[
+  {
+    "at": "2026-12-28T13:51:09.075Z",
+    "latest": 241772,
+    "safe": 241770,
+    "finalized": 241770,
+    "latestHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "safeHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7",
+    "finalizedHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7"
+  },
+  {
+    "at": "2026-12-28T13:51:11.185Z",
+    "latest": 241772,
+    "safe": 241770,
+    "finalized": 241770,
+    "latestHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "safeHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7",
+    "finalizedHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7"
+  },
+  {
+    "at": "2026-12-28T13:51:13.294Z",
+    "latest": 241772,
+    "safe": 241770,
+    "finalized": 241770,
+    "latestHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "safeHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7",
+    "finalizedHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7"
+  },
+  {
+    "at": "2026-12-28T13:51:15.632Z",
+    "latest": 241772,
+    "safe": 241770,
+    "finalized": 241770,
+    "latestHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "safeHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7",
+    "finalizedHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7"
+  },
+  {
+    "at": "2026-12-28T13:51:17.779Z",
+    "latest": 241772,
+    "safe": 241770,
+    "finalized": 241770,
+    "latestHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "safeHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7",
+    "finalizedHash": "0x52fa8c90630ed6f2e41a7044e1762476ee599ba5462ea4b4ade3f1d627a411f7"
+  },
+  {
+    "at": "2026-12-28T13:51:19.904Z",
+    "latest": 241773,
+    "safe": 241771,
+    "finalized": 241771,
+    "latestHash": "0xf52d005e726bc9c2ff07168a8a586e452dd1ca9b52e6aa209131ee86339db722",
+    "safeHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3",
+    "finalizedHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3"
+  },
+  {
+    "at": "2026-12-28T13:51:22.016Z",
+    "latest": 241773,
+    "safe": 241771,
+    "finalized": 241771,
+    "latestHash": "0xf52d005e726bc9c2ff07168a8a586e452dd1ca9b52e6aa209131ee86339db722",
+    "safeHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3",
+    "finalizedHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3"
+  },
+  {
+    "at": "2026-12-28T13:51:24.100Z",
+    "latest": 241773,
+    "safe": 241771,
+    "finalized": 241771,
+    "latestHash": "0xf52d005e726bc9c2ff07168a8a586e452dd1ca9b52e6aa209131ee86339db722",
+    "safeHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3",
+    "finalizedHash": "0x58a41a1bbe1d268b83a7b66bc4b8307611b5469de35c33d6d1c2da6f48d661e3"
+  },
+  {
+    "at": "2026-12-28T13:51:26.235Z",
+    "latest": 241774,
+    "safe": 241772,
+    "finalized": 241772,
+    "latestHash": "0x254e834c50f00d1fc4437dfd609ef67b81c9aa2ba4968bd95eb8e8fc6b6e0023",
+    "safeHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "finalizedHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf"
+  },
+  {
+    "at": "2026-12-28T13:51:28.703Z",
+    "latest": 241774,
+    "safe": 241772,
+    "finalized": 241772,
+    "latestHash": "0x254e834c50f00d1fc4437dfd609ef67b81c9aa2ba4968bd95eb8e8fc6b6e0023",
+    "safeHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "finalizedHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf"
+  },
+  {
+    "at": "2026-12-28T13:51:31.031Z",
+    "latest": 241774,
+    "safe": 241772,
+    "finalized": 241772,
+    "latestHash": "0x254e834c50f00d1fc4437dfd609ef67b81c9aa2ba4968bd95eb8e8fc6b6e0023",
+    "safeHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "finalizedHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf"
+  },
+  {
+    "at": "2026-12-28T13:51:34.089Z",
+    "latest": 241774,
+    "safe": 241772,
+    "finalized": 241772,
+    "latestHash": "0x254e834c50f00d1fc4437dfd609ef67b81c9aa2ba4968bd95eb8e8fc6b6e0023",
+    "safeHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "finalizedHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf"
+  },
+  {
+    "at": "2026-12-28T13:51:36.203Z",
+    "latest": 241774,
+    "safe": 241772,
+    "finalized": 241772,
+    "latestHash": "0x254e834c50f00d1fc4437dfd609ef67b81c9aa2ba4968bd95eb8e8fc6b6e0023",
+    "safeHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "finalizedHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf"
+  },
+  {
+    "at": "2026-12-28T13:51:38.317Z",
+    "latest": 241774,
+    "safe": 241772,
+    "finalized": 241772,
+    "latestHash": "0x254e834c50f00d1fc4437dfd609ef67b81c9aa2ba4968bd95eb8e8fc6b6e0023",
+    "safeHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "finalizedHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf"
+  },
+  {
+    "at": "2026-12-28T13:51:40.501Z",
+    "latest": 241774,
+    "safe": 241772,
+    "finalized": 241772,
+    "latestHash": "0x254e834c50f00d1fc4437dfd609ef67b81c9aa2ba4968bd95eb8e8fc6b6e0023",
+    "safeHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf",
+    "finalizedHash": "0x49819a2dc4dec881ce6035d54d1c65e02d021f992095ac5cb955756b4ca470bf"
+  }
+]

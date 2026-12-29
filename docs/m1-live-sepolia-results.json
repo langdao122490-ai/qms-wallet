@@ -1,0 +1,89 @@
+{
+  "startedAt": "2026-12-28T15:08:11.974Z",
+  "network": "Ethereum Sepolia 11155111",
+  "steps": [
+    {
+      "name": "production-build-ready",
+      "at": "2026-12-28T15:08:13.236Z",
+      "data": {
+        "startBalanceEth": "0.05",
+        "expectedAddress": "0xAD7c62f3FfD4baD6a775F55C3Bc5f888f172B9b5"
+      }
+    },
+    {
+      "name": "wallet-imported",
+      "at": "2026-12-28T15:08:16.006Z"
+    },
+    {
+      "name": "imported-address-matches",
+      "at": "2026-12-28T15:08:16.114Z",
+      "data": {
+        "address": "0xAD7c62f3FfD4baD6a775F55C3Bc5f888f172B9b5"
+      }
+    },
+    {
+      "name": "sepolia-balance-visible",
+      "at": "2026-12-28T15:08:19.895Z",
+      "data": {
+        "selected": "11155111",
+        "balanceText": "0.05 ETH",
+        "homeText": "ETH on Sepolia 0.05 ETH 0xAD7c62f3Ff…f172B9b5 Copy ↑ Send ↓ Receive ACTIVITY Details → Explorer history is unavailable: Etherscan API key not set. Only local records are shown; balance comes directly from RPC. No transactions yet for this account on Sepolia. Keys are generated and encrypted inside the background service worker. Only seed-backed accounts are supported in M1."
+      }
+    },
+    {
+      "name": "sepolia-send-broadcast",
+      "at": "2026-12-28T15:08:22.743Z",
+      "data": {
+        "hash": "0x77311cec20f8d06f1c64c40c902459257e3de5de484cce903dca204311e8e14a",
+        "warnings": [
+          "This address has no transaction history or contract code on this chain. Double-check it."
+        ]
+      }
+    },
+    {
+      "name": "sepolia-ui-finalized",
+      "at": "2026-12-28T15:23:15.672Z",
+      "data": {
+        "hash": "0x77311cec20f8d06f1c64c40c902459257e3de5de484cce903dca204311e8e14a"
+      }
+    },
+    {
+      "name": "sepolia-rpc-finalized",
+      "at": "2026-12-28T15:23:16.778Z",
+      "data": {
+        "hash": "0x77311cec20f8d06f1c64c40c902459257e3de5de484cce903dca204311e8e14a",
+        "block": 12430644,
+        "finalizedBlock": 12430653,
+        "status": "0x1",
+        "gasUsed": 21000,
+        "effectiveGasPrice": "0xde6cc",
+        "startBalanceEth": "0.05",
+        "endBalanceEth": "0.039999980867908",
+        "recipientBalanceWei": "2730790020751840945197"
+      }
+    }
+  ],
+  "screenshots": [
+    "docs/screenshots/16-sepolia-welcome.png",
+    "docs/screenshots/17-sepolia-funded.png",
+    "docs/screenshots/18-sepolia-send-review.png",
+    "docs/screenshots/19-sepolia-broadcast.png",
+    "docs/screenshots/20-sepolia-activity-finalized.png"
+  ],
+  "ok": true,
+  "finishedAt": "2026-12-28T15:23:16.778Z",
+  "address": "0xAD7c62f3FfD4baD6a775F55C3Bc5f888f172B9b5",
+  "sendHash": "0x77311cec20f8d06f1c64c40c902459257e3de5de484cce903dca204311e8e14a",
+  "explorerUrl": "https://sepolia.etherscan.io/tx/0x77311cec20f8d06f1c64c40c902459257e3de5de484cce903dca204311e8e14a",
+  "blockNumber": 12430644,
+  "finalizedBlock": 12430653,
+  "gasUsed": 21000,
+  "effectiveGasPrice": "0xde6cc",
+  "startBalanceEth": "0.05",
+  "endBalanceEth": "0.039999980867908",
+  "recipientBalanceWei": "2730790020751840945197",
+  "warnings": [
+    "This address has no transaction history or contract code on this chain. Double-check it."
+  ],
+  "consoleErrors": []
+}
