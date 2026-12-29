@@ -184,7 +184,17 @@ export const APPROVAL_PROVIDER_METHODS = [
   'wallet_switchEthereumChain',
 ] as const;
 
-export const ALLOWED_PROVIDER_METHODS: ReadonlySet<string> = new Set([...READ_ONLY_PROVIDER_METHODS, ...APPROVAL_PROVIDER_METHODS]);
+/** EIP-2255 account permissions used by injected connectors such as ConnectKit/wagmi. */
+export const PERMISSION_PROVIDER_METHODS = [
+  'wallet_getPermissions',
+  'wallet_requestPermissions',
+] as const;
+
+export const ALLOWED_PROVIDER_METHODS: ReadonlySet<string> = new Set([
+  ...READ_ONLY_PROVIDER_METHODS,
+  ...APPROVAL_PROVIDER_METHODS,
+  ...PERMISSION_PROVIDER_METHODS,
+]);
 
 /** Methods that must never be forwarded from a page to the wallet's internal message handler. */
 export const FORBIDDEN_PROVIDER_METHODS = [
@@ -197,7 +207,6 @@ export const FORBIDDEN_PROVIDER_METHODS = [
   'eth_signTypedData_v3',
   'wallet_addEthereumChain',
   'wallet_watchAsset',
-  'wallet_requestPermissions',
   'qms_internal',
 ] as const;
 

@@ -2,6 +2,7 @@ import { getAddress, isAddress, type Hex } from 'viem';
 import { CHAINS, getChain, toPublicChain } from '../shared/chains';
 import { AppError, errorToJSON, PROVIDER_ERRORS, ProviderError } from '../shared/errors';
 import { formatAssetAmount, hexToUtf8OrHex, safeJsonStringify } from '../shared/format';
+import { buildEthAccountsPermission, parseWalletRequestPermissions } from '../shared/permissions';
 import { checkPhishing } from '../shared/phishing';
 import { validateRpcUrl } from '../shared/rpc-url';
 import {
@@ -70,9 +71,29 @@ interface PendingRecord {
   txParams?: { to: string; valueWei: string; data: Hex };
 }
 
+interface ProviderPortState {
+  origin: string;
+  pendingId: string | null;
+}
+
+interface DeferredConnect {
+  id: string;
+  port: chrome.runtime.Port;
+  providerRequestId: string;
+  state: ProviderPortState;
+  origin: string;
+  method: 'eth_requestAccounts' | 'wallet_requestPermissions';
+  params: unknown;
+  expiresAt: number;
+  windowId: number | null;
+  timer: ReturnType<typeof setTimeout>;
+}
+
 const pendingRequests = new Map<string, PendingRecord>();
 const approvalWindows = new Map<number, string>();
-const providerPorts = new Map<chrome.runtime.Port, { origin: string; pendingId: string | null }>();
+const deferredConnects = new Map<string, DeferredConnect>();
+const deferredConnectWindows = new Map<number, string>();
+const providerPorts = new Map<chrome.runtime.Port, ProviderPortState>();
 let quickPollTimer: ReturnType<typeof setTimeout> | null = null;
 
 function randomHex(bytes = 16): string {
@@ -123,6 +144,13 @@ async function loadWalletCollection(): Promise<WalletCollectionV1 | null> {
 async function loadVault(): Promise<VaultV1 | null> {
   const collection = await loadWalletCollection();
   return collection ? activeWallet(collection).vault : null;
+}
+
+function selectedVaultAddress(vault: VaultV1 | null): string | null {
+  if (!vault) return null;
+  const accounts = vault.publicMeta.accounts;
+  const selectedIndex = Math.min(Math.max(vault.publicMeta.selectedIndex, 0), Math.max(accounts.length - 1, 0));
+  return accounts[selectedIndex]?.address ?? null;
 }
 
 async function saveVault(vault: VaultV1): Promise<void> {
@@ -386,6 +414,120 @@ function postProviderError(port: chrome.runtime.Port | null, id: string, error: 
   }
 }
 
+function permissionFor(origin: string, address: string) {
+  return buildEthAccountsPermission({ origin, address, id: randomHex(16) });
+}
+
+function connectRequestResult(method: string, origin: string, address: string): unknown {
+  return method === 'wallet_requestPermissions' ? [permissionFor(origin, address)] : [address];
+}
+
+function takeDeferred(id: string): DeferredConnect | null {
+  const record = deferredConnects.get(id);
+  if (!record) return null;
+  deferredConnects.delete(id);
+  clearTimeout(record.timer);
+  if (record.windowId !== null) deferredConnectWindows.delete(record.windowId);
+  if (record.state.pendingId === id) record.state.pendingId = null;
+  return record;
+}
+
+function rejectDeferred(id: string, error: unknown): void {
+  const record = takeDeferred(id);
+  if (!record) return;
+  postProviderError(record.port, record.providerRequestId, error);
+}
+
+/**
+ * Keep a connect request pending while the wallet is locked or not initialized yet.
+ * The extension popup handles unlock/onboarding; completing it resumes this request.
+ */
+async function deferConnect(params: {
+  port: chrome.runtime.Port;
+  state: ProviderPortState;
+  requestId: string;
+  method: DeferredConnect['method'];
+  params: unknown;
+  origin: string;
+}): Promise<void> {
+  const id = randomHex(16);
+  params.state.pendingId = id;
+  const record: DeferredConnect = {
+    id,
+    port: params.port,
+    providerRequestId: params.requestId,
+    state: params.state,
+    origin: params.origin,
+    method: params.method,
+    params: params.params,
+    expiresAt: Date.now() + APPROVAL_TTL_MS,
+    windowId: null,
+    timer: setTimeout(() => {
+      rejectDeferred(id, new ProviderError(4001, 'Connection request expired.'));
+    }, APPROVAL_TTL_MS),
+  };
+  deferredConnects.set(id, record);
+  try {
+    const win = await chrome.windows.create({
+      url: chrome.runtime.getURL('popup.html'),
+      type: 'popup',
+      width: 388,
+      height: 700,
+      focused: true,
+    });
+    if (!deferredConnects.has(id)) {
+      if (win?.id !== undefined) void chrome.windows.remove(win.id).catch(() => undefined);
+      return;
+    }
+    if (!win || win.id === undefined) throw new Error('chrome.windows.create returned no window');
+    record.windowId = win.id;
+    deferredConnectWindows.set(win.id, id);
+  } catch (error) {
+    if (deferredConnects.has(id)) {
+      rejectDeferred(id, new AppError('APPROVAL_WINDOW_FAILED', error instanceof Error ? error.message : 'Could not open wallet window'));
+    }
+  }
+}
+
+/** Resume deferred connect requests once the wallet becomes unlocked (after onboarding or unlock). */
+async function resumeDeferredConnects(): Promise<void> {
+  if (deferredConnects.size === 0) return;
+  const collection = await loadWalletCollection();
+  if (!collection || !keyring.isUnlocked) return;
+  for (const [id, snapshot] of [...deferredConnects]) {
+    if (!deferredConnects.has(id)) continue;
+    if (snapshot.expiresAt <= Date.now()) {
+      rejectDeferred(id, new ProviderError(4001, 'Connection request expired.'));
+      continue;
+    }
+    const record = takeDeferred(id);
+    if (!record) continue;
+    try {
+      const { account } = await requireUnlocked();
+      const sites = await store.getSites();
+      if (sites[record.origin]) {
+        postProviderResponse(record.port, record.providerRequestId, connectRequestResult(record.method, record.origin, account.address));
+        continue;
+      }
+      const settings = await store.getSettings();
+      const chain = resolveChain(getChain(settings.selectedChainId), settings);
+      await openConnectApproval({
+        port: record.port,
+        portState: record.state,
+        requestId: record.providerRequestId,
+        method: record.method,
+        params: record.params,
+        origin: record.origin,
+        accountAddress: account.address,
+        chain,
+      });
+    } catch (error) {
+      if (record.state.pendingId && !pendingRequests.has(record.state.pendingId)) record.state.pendingId = null;
+      postProviderError(record.port, record.providerRequestId, error);
+    }
+  }
+}
+
 function rejectAllPending(error: ProviderError): void {
   for (const [approvalId, record] of [...pendingRequests.entries()]) {
     postProviderError(record.port, record.providerRequestId, error);
@@ -408,7 +550,7 @@ async function lockWallet(): Promise<void> {
 
 async function openApproval(params: {
   port: chrome.runtime.Port;
-  portState: { origin: string; pendingId: string | null };
+  portState: ProviderPortState;
   requestId: string;
   kind: DappRequestKind;
   method: string;
@@ -467,6 +609,34 @@ async function openApproval(params: {
   }
 }
 
+async function openConnectApproval(params: {
+  port: chrome.runtime.Port;
+  portState: ProviderPortState;
+  requestId: string;
+  method: 'eth_requestAccounts' | 'wallet_requestPermissions';
+  params: unknown;
+  origin: string;
+  accountAddress: string;
+  chain: ChainConfig;
+}): Promise<void> {
+  await openApproval({
+    port: params.port,
+    portState: params.portState,
+    requestId: params.requestId,
+    kind: 'connect',
+    method: params.method,
+    params: params.params,
+    chain: params.chain,
+    summary: `Connect to ${checkPhishing(params.origin).displayHost}`,
+    view: {
+      params: {
+        requestedAccount: params.accountAddress,
+        ...(params.method === 'wallet_requestPermissions' ? { requestedPermissions: params.params } : {}),
+      },
+    },
+  });
+}
+
 function providerOrigin(port: chrome.runtime.Port): string | null {
   const sender = port.sender;
   const candidates = [sender?.origin, sender?.url];
@@ -490,7 +660,7 @@ async function handleReadOnly(chain: ChainConfig, method: string, params: unknow
   return rpc(url, method, params, 25_000);
 }
 
-async function processProviderRequest(port: chrome.runtime.Port, state: { origin: string; pendingId: string | null }, id: string, method: string, params: unknown): Promise<void> {
+async function processProviderRequest(port: chrome.runtime.Port, state: ProviderPortState, id: string, method: string, params: unknown): Promise<void> {
   try {
     if (typeof method !== 'string' || !ALLOWED_PROVIDER_METHODS.has(method)) {
       throw PROVIDER_ERRORS.unsupportedMethod(String(method));
@@ -513,22 +683,42 @@ async function processProviderRequest(port: chrome.runtime.Port, state: { origin
       return;
     }
 
-    const { vault, account } = await requireUnlocked();
-    const sites = await store.getSites();
+    if (method === 'wallet_getPermissions') {
+      const sites = await store.getSites();
+      const address = selectedVaultAddress(await loadVault());
+      postProviderResponse(port, id, address && sites[state.origin] ? [permissionFor(state.origin, address)] : []);
+      return;
+    }
 
-    if (method === 'eth_requestAccounts') {
+    if (method === 'eth_requestAccounts' || method === 'wallet_requestPermissions') {
       if (state.pendingId) throw PROVIDER_ERRORS.requestPending();
-      if (sites[state.origin]) {
-        postProviderResponse(port, id, [account.address]);
+      if (method === 'wallet_requestPermissions') parseWalletRequestPermissions(args);
+      const argsForConnect = method === 'wallet_requestPermissions' ? args : [];
+      if (!(await loadWalletCollection()) || !keyring.isUnlocked) {
+        await deferConnect({ port, state, requestId: id, method, params: argsForConnect, origin: state.origin });
         return;
       }
-      await openApproval({
-        port, portState: state, requestId: id, kind: 'connect', method, params: [], chain,
-        summary: `Connect to ${checkPhishing(state.origin).displayHost}`,
-        view: { params: { requestedAccount: account.address } },
+      const { account } = await requireUnlocked();
+      const sites = await store.getSites();
+      if (sites[state.origin]) {
+        postProviderResponse(port, id, connectRequestResult(method, state.origin, account.address));
+        return;
+      }
+      await openConnectApproval({
+        port,
+        portState: state,
+        requestId: id,
+        method,
+        params: argsForConnect,
+        origin: state.origin,
+        accountAddress: account.address,
+        chain,
       });
       return;
     }
+
+    const { account } = await requireUnlocked();
+    const sites = await store.getSites();
 
     // EIP-3326 allows a dApp to request a network switch before connecting; all other sensitive methods require a connection.
     if (!sites[state.origin] && method !== 'wallet_switchEthereumChain') {
@@ -694,7 +884,7 @@ async function resolvePending(id: string, approve: boolean, phishingAcknowledged
       const sites = await store.getSites();
       sites[record.view.origin] = { origin: record.view.origin, connectedAt: new Date().toISOString() };
       await store.setSites(sites);
-      result = [account.address];
+      result = connectRequestResult(record.view.method, record.view.origin, account.address);
       void vault;
     } else if (record.view.kind === 'switch_chain') {
       const targetId = record.view.targetChainId as number;
@@ -815,6 +1005,7 @@ async function handleUi(request: UiRequest): Promise<unknown> {
       touchActivitySoon();
       await broadcastAccounts();
       await notifyState();
+      await resumeDeferredConnects();
       return (await getWalletState()) as never;
     }
     case 'wallet.importVault': {
@@ -834,6 +1025,7 @@ async function handleUi(request: UiRequest): Promise<unknown> {
       touchActivitySoon();
       await broadcastAccounts();
       await notifyState();
+      await resumeDeferredConnects();
       return (await getWalletState()) as never;
     }
     case 'wallet.createAdditional': {
@@ -957,6 +1149,7 @@ async function handleUi(request: UiRequest): Promise<unknown> {
       touchActivitySoon();
       await broadcastAccounts();
       await notifyState();
+      await resumeDeferredConnects();
       return (await getWalletState()) as never;
     }
     case 'wallet.lock': {
@@ -1297,6 +1490,8 @@ chrome.runtime.onConnect.addListener((port) => {
       if (record) {
         pendingRequests.delete(state.pendingId);
         closeApprovalWindow(record.windowId);
+      } else if (deferredConnects.has(state.pendingId)) {
+        takeDeferred(state.pendingId);
       }
     }
     providerPorts.delete(port);
@@ -1304,6 +1499,12 @@ chrome.runtime.onConnect.addListener((port) => {
 });
 
 chrome.windows.onRemoved.addListener((windowId) => {
+  const deferredId = deferredConnectWindows.get(windowId);
+  if (deferredId) {
+    deferredConnectWindows.delete(windowId);
+    rejectDeferred(deferredId, PROVIDER_ERRORS.userRejected());
+    return;
+  }
   const id = approvalWindows.get(windowId);
   if (!id) return;
   approvalWindows.delete(windowId);

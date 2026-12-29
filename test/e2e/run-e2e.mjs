@@ -297,6 +297,58 @@ async function main() {
     if (!internal.rejected || internal.code !== 4200) throw new Error(`Internal method was not rejected: ${JSON.stringify(internal)}`);
     step('provider-whitelist-rejects-internal-method', internal);
 
+    // ---- EIP-2255 permissions (QWAP/ConnectKit) and deferred connect after relock ----
+    const grantedPermissions = await dapp.evaluate(() => window.__qmsDetail.provider.request({
+      method: 'wallet_requestPermissions', params: [{ eth_accounts: {} }],
+    }).then((result) => ({ result })).catch((error) => ({ error: { code: error.code, message: error.message } })));
+    if (!Array.isArray(grantedPermissions.result)
+      || grantedPermissions.result[0]?.parentCapability !== 'eth_accounts'
+      || grantedPermissions.result[0]?.caveats?.[0]?.value?.[0]?.toLowerCase() !== address.toLowerCase()) {
+      throw new Error(`wallet_requestPermissions returned ${JSON.stringify(grantedPermissions)}`);
+    }
+    const currentPermissions = await dapp.evaluate(() => window.__qmsDetail.provider.request({ method: 'wallet_getPermissions' }));
+    if (!Array.isArray(currentPermissions) || currentPermissions[0]?.caveats?.[0]?.value?.[0]?.toLowerCase() !== address.toLowerCase()) {
+      throw new Error(`wallet_getPermissions returned ${JSON.stringify(currentPermissions)}`);
+    }
+    step('dapp-eip2255-permissions', { permission: grantedPermissions.result[0].parentCapability, accounts: grantedPermissions.result[0].caveats[0].value });
+
+    const lockedResponse = await popup.evaluate(async () => chrome.runtime.sendMessage({ channel: 'qms-ui', request: { type: 'wallet.lock' } }));
+    if (!lockedResponse?.ok || !lockedResponse.result?.locked) throw new Error(`Could not lock wallet: ${JSON.stringify(lockedResponse)}`);
+    // Simulate a fresh origin: authorization is removed while the wallet stays locked.
+    await sw.evaluate(async () => {
+      const key = 'qms.sites.v1';
+      const result = await chrome.storage.local.get(key);
+      await chrome.storage.local.set({ [key]: {} });
+      void result;
+    });
+    const unlockPopupPromise = context.waitForEvent('page', { predicate: (p) => p.url().includes('popup.html'), timeout: 15000 });
+    const deferredPromise = dapp.evaluate(() => window.__qmsDetail.provider.request({
+      method: 'wallet_requestPermissions', params: [{ eth_accounts: {} }],
+    }).then((result) => ({ result })).catch((error) => ({ error: { code: error.code, message: error.message } })));
+    const unlockPopup = await unlockPopupPromise;
+    await unlockPopup.waitForLoadState('domcontentloaded');
+    await waitVisible(unlockPopup, 'lock-screen');
+    await unlockPopup.setViewportSize({ width: 388, height: 700 });
+    const deferredApprovalPromise = context.waitForEvent('page', { predicate: (p) => p.url().includes('approval.html'), timeout: 15000 });
+    await unlockPopup.fill(sel('unlock-password-input'), PASSWORD);
+    await unlockPopup.click(sel('unlock-btn'));
+    const deferredApproval = await deferredApprovalPromise;
+    await deferredApproval.waitForLoadState('domcontentloaded');
+    await waitVisible(deferredApproval, 'approval-page');
+    const deferredApprovalText = await deferredApproval.locator(sel('approval-page')).innerText();
+    if (!deferredApprovalText.toLowerCase().includes('wallet_requestpermissions') || !deferredApprovalText.toLowerCase().includes(address.toLowerCase())) {
+      throw new Error(`Deferred approval did not show the permission request: ${deferredApprovalText.slice(0, 1000)}`);
+    }
+    await deferredApproval.click(sel('approval-approve'));
+    const deferredPermission = await withTimeout(deferredPromise, 15000, 'deferred wallet_requestPermissions');
+    if (!Array.isArray(deferredPermission.result)
+      || deferredPermission.result[0]?.caveats?.[0]?.value?.[0]?.toLowerCase() !== address.toLowerCase()) {
+      throw new Error(`Deferred permission request failed: ${JSON.stringify(deferredPermission)}`);
+    }
+    await deferredApproval.close().catch(() => undefined);
+    await unlockPopup.close().catch(() => undefined);
+    step('dapp-connect-after-relock-resumes', { accounts: deferredPermission.result[0].caveats[0].value });
+
     // ---- M2: custom RPC override (verified chain ID + optional host permission) ----
     await popup.bringToFront();
     await popup.click(sel('nav-settings'));

@@ -44,7 +44,7 @@ A multi-chain EVM browser wallet (Chrome MV3) built with a QMS-first, post-quant
 - Privacy mode masks balances and activity amounts; a reveal button shows them for 15 seconds.
 - Per-chain custom RPC override: URL validation (HTTPS only, HTTP only for localhost), optional host permission requested for that origin only, live `eth_chainId` verification before saving, dRPC/API keys can live in the URL and are never logged.
 - Store packaging (`npm run package`) produces a Chrome Web Store zip plus SHA-256.
-- EIP-1193 provider + EIP-6963 discovery, read-only method whitelist, approval windows for connect, `personal_sign`, `eth_signTypedData_v4`, `eth_sendTransaction`, `wallet_switchEthereumChain`; reject returns 4001.
+- EIP-1193 provider + EIP-6963 discovery, read-only method whitelist, EIP-2255 `eth_accounts` permissions (`wallet_requestPermissions` / `wallet_getPermissions`), and approval windows for connect, `personal_sign`, `eth_signTypedData_v4`, `eth_sendTransaction`, `wallet_switchEthereumChain`; reject returns 4001. Connect requests stay pending while the wallet is locked or not yet initialized, open the wallet popup for unlock/onboarding, then continue to approval.
 - Phishing checks: punycode display, mixed-script/confusable characters, protected-brand lookalikes and deceptive subdomains; block-level warnings require explicit acknowledgement.
 - English-first UI (new profiles default to English) with a simplified Chinese language toggle, auto-lock, password attempt backoff, security settings, password-gated one-word-at-a-time backup reveal.
 
@@ -87,8 +87,8 @@ Chinese and English layouts at 380×600 and 360×600 are checked in [docs/screen
 | Command | What it does |
 |---|---|
 | `npm run typecheck` | TypeScript strict, no emit |
-| `npm test` | Vitest unit tests (84 tests): default settings, vault, multi-wallet collection/migration, derivation/signing, EIP-1559 serialization, replacement fee bump, custom RPC URL validation, WebAuthn DER/base64url helpers, M4 PQ fee-hook/interface placeholder checks, fee/gas/finality SDK, phishing, history merge, formatting, protocol/i18n |
-| `npm run e2e` | Loads the real built extension in Chromium against a local mock EVM: create → backup → receive → send → finalized, plus EIP-6963 connect, `personal_sign`, dApp send, reject 4001, whitelist check, custom RPC, privacy mode, replacement, and two-wallet B → A transfer with relock/unlock |
+| `npm test` | Vitest unit tests (89 tests): default settings, vault, multi-wallet collection/migration, derivation/signing, EIP-1559 serialization, replacement fee bump, custom RPC URL validation, WebAuthn DER/base64url helpers, M4 PQ fee-hook/interface placeholder checks, fee/gas/finality SDK, phishing, history merge, formatting, EIP-2255 permissions, protocol/i18n |
+| `npm run e2e` | Loads the real built extension in Chromium against a local mock EVM: create → backup → receive → send → finalized, plus EIP-6963 connect, `personal_sign`, dApp send, reject 4001, whitelist check, EIP-2255 permissions, deferred connect after relock, custom RPC, privacy mode, replacement, and two-wallet B → A transfer with relock/unlock |
 | `npm run e2e:live` | Builds production `dist`, loads it, and performs a real QMS Testnet transfer from a fresh wallet funded by the M0 probe wallet; waits for finalized. Testnet only; consumes a small amount of test QMS |
 | `npm run e2e:live:sepolia` | Builds production `dist`, imports the funded Sepolia test mnemonic from `.secrets/sepolia-test-wallet.json`, sends 0.01 Sepolia ETH, and waits for `finalized` (about 13 minutes). Sepolia testnet only |
 | `node test/e2e/run-live-m3.mjs` | M3 live E2E on QMS Testnet: builds the extension with a temporary local bundler URL, uses a Chromium virtual WebAuthn authenticator, creates a Passkey smart account, sends a Paymaster-sponsored transfer, upgrades the imported EOA via EIP-7702 and sends a second sponsored transfer. Consumes test QMS per run |
@@ -98,7 +98,7 @@ Chinese and English layouts at 380×600 and 360×600 are checked in [docs/screen
 
 Latest recorded results:
 
-- Unit: **14 files / 84 tests passed** (`test/unit/`).
+- Unit: **15 files / 89 tests passed** (`test/unit/`).
 - Mock extension E2E: **PASS** — [docs/m1-e2e-results.json](docs/m1-e2e-results.json), screenshots 01–10, 21–23, and 29–32. Covers M1 flows plus M2 custom RPC, privacy mode, cancel-pending replacement, and multi-wallet import, relock/unlock, and B → A transfer.
 - QMS Testnet live E2E: **PASS** — [docs/m1-live-qms-results.json](docs/m1-live-qms-results.json), screenshots 11–15.
 - Ethereum Sepolia live E2E: **PASS** — [docs/m1-live-sepolia-results.json](docs/m1-live-sepolia-results.json), screenshots 16–20.

@@ -42,8 +42,18 @@ describe('provider whitelist', () => {
   });
 
   it('keeps the read-only list free of approval methods', () => {
-    for (const m of ['eth_sendTransaction', 'personal_sign', 'eth_requestAccounts', 'eth_signTypedData_v4']) {
+    for (const m of ['eth_sendTransaction', 'personal_sign', 'eth_requestAccounts', 'eth_signTypedData_v4', 'wallet_requestPermissions']) {
       expect((READ_ONLY_PROVIDER_METHODS as readonly string[]).includes(m)).toBe(false);
+    }
+  });
+
+  it('allows the EIP-2255 permission methods used by QWAP/ConnectKit', () => {
+    for (const m of ['wallet_getPermissions', 'wallet_requestPermissions']) {
+      expect(ALLOWED_PROVIDER_METHODS.has(m), m).toBe(true);
+      expect(FORBIDDEN_PROVIDER_METHODS as readonly string[]).not.toContain(m);
+    }
+    for (const m of ['wallet_revokePermissions', 'wallet_getCapabilities', 'wallet_sendCalls']) {
+      expect(ALLOWED_PROVIDER_METHODS.has(m), m).toBe(false);
     }
   });
 
